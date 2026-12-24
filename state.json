@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56576
+  "RealMadrid_Fra": 56590
  },
  "sujets_recents": [
   {
@@ -51,9 +51,43 @@
   {
    "sujet": "Mbappé et Bellingham dans le top 10",
    "ts": 1798133924.740417
+  },
+  {
+   "sujet": "vinicius junior tranche entre messi et ronaldo",
+   "ts": 1798150360.323558
+  },
+  {
+   "sujet": "endrick souhaite toujours rejoindre ac milan",
+   "ts": 1798150360.323558
+  },
+  {
+   "sujet": "arda guler declare son amour au club",
+   "ts": 1798150360.323558
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56584",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56584,
+   "texte": "🚨 Vini Jr :\n\n« Messi ou Cristiano ? LES DEUX.\nL’adversaire le plus difficile à affronter ? Messi.\nQui est mon idole ? Ronaldo. Cristiano ou R9 ? Les deux (rires). »",
+   "ts": 1798138890.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "vinicius junior tranche entre messi et ronaldo"
+  },
+  {
+   "cle": "RealMadrid_Fra:56577",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56577,
+   "texte": "🚨🔙 Arda Güler : « Quand on vous présente comme un joueur du Real Madrid, c’est comme une CÉRÉMONIE DE MARIAGE.\n\nVotre contrat est de 6 ans, mais l'idée est de rester ensemble POUR TOUJOURS. 🤍",
+   "ts": 1798134159.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "arda guler declare son amour au club"
+  },
   {
    "cle": "RealMadrid_Fra:56565",
    "source": "RealMadrid_Fra",
@@ -64,17 +98,6 @@
    "urgent": false,
    "type": "rumeur",
    "sujet": "Arsenal s'intéresse au cas Vinicius Jr"
-  },
-  {
-   "cle": "RealMadrid_Fra:56557",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56557,
-   "texte": "🚨 Les 100 meilleurs footballeurs masculins du monde en 2026 (positions 1 à 20). \n\nguardian\n\n3 - Kylian Mbappé\n6 - Jude Bellingham",
-   "ts": 1798110081.0,
-   "score": 7,
-   "urgent": false,
-   "type": "stat",
-   "sujet": "Mbappé et Bellingham dans le top 10"
   },
   {
    "cle": "RealMadrid_Fra:56560",
@@ -90,7 +113,7 @@
  ],
  "compteur": {
   "jour": "2026-12-24",
-  "nb": 9
+  "nb": 10
  },
- "dernier_creneau": "2026-12-24T17:10:00-04:00"
+ "dernier_creneau": "2026-12-24T18:44:00-04:00"
 }
