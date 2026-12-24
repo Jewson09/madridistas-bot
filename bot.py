@@ -76,16 +76,16 @@ def ia(prompt, json_attendu=True, temperature=0.4):
         response_mime_type="application/json" if json_attendu else "text/plain",
     )
     derniere_erreur = None
-    for modele in config.MODELES_GEMINI:
-        for essai in range(3):
+    for tour in range(3):
+        for modele in config.MODELES_GEMINI:
             try:
                 rep = _client_ia.models.generate_content(model=modele, contents=prompt, config=cfg)
                 texte = (rep.text or "").strip()
                 return json.loads(texte) if json_attendu else texte
-            except Exception as e:  # quota, modèle indisponible, JSON cassé...
+            except Exception as e:  # surcharge, quota, JSON cassé... -> on passe tout de suite au modèle suivant
                 derniere_erreur = e
-                print(f"[IA] {modele} essai {essai + 1} : {e}")
-                time.sleep(15 * (essai + 1))
+                print(f"[IA] {modele} (tour {tour + 1}) : {str(e)[:120]}")
+        time.sleep(10 * (tour + 1))
     raise RuntimeError(f"Gemini indisponible : {derniere_erreur}")
 
 
@@ -207,7 +207,8 @@ async def main():
     limite = (now - timedelta(hours=48)).timestamp()
     etat["sujets_recents"] = [s for s in etat["sujets_recents"] if s["ts"] > limite]
     expir = (now - timedelta(hours=config.EXPIRATION_HEURES)).timestamp()
-    etat["en_attente"] = [i for i in etat["en_attente"] if i["ts"] > expir]
+    etat["en_attente"] = [i for i in etat["en_attente"]
+                          if i["ts"] > expir and i.get("source") in config.SOURCES]
 
     client = TelegramClient(StringSession(os.environ["TG_SESSION"]),
                             int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])

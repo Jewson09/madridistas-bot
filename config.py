@@ -10,7 +10,7 @@
 CANAL_CIBLE = "MadridistasFR"
 
 # Canaux sources (le bot les lit, sans jamais y écrire)
-SOURCES = ["realmadridcdf", "RealMadrid_Fra"]
+SOURCES = ["RealMadrid_Fra"]
 
 # Fuseau horaire de référence (le tien)
 FUSEAU = "America/Santo_Domingo"
