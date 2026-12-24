@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56556
+  "RealMadrid_Fra": 56576
  },
  "sujets_recents": [
   {
@@ -23,12 +23,74 @@
   {
    "sujet": "statistiques impressionnantes de arda guler cette saison",
    "ts": 1798109934.158261
+  },
+  {
+   "sujet": "Araujo évoque ses duels contre Vinicius",
+   "ts": 1798133924.740417
+  },
+  {
+   "sujet": "Le Real Madrid cible Michael Olise",
+   "ts": 1798133924.740417
+  },
+  {
+   "sujet": "Prolongation de Jude Bellingham en janvier",
+   "ts": 1798133924.740417
+  },
+  {
+   "sujet": "Arsenal s'intéresse au cas Vinicius Jr",
+   "ts": 1798133924.740417
+  },
+  {
+   "sujet": "Tensions entre Mastantuono et la Fiorentina",
+   "ts": 1798133924.740417
+  },
+  {
+   "sujet": "Mariano raconte l'entraînement des remontées",
+   "ts": 1798133924.740417
+  },
+  {
+   "sujet": "Mbappé et Bellingham dans le top 10",
+   "ts": 1798133924.740417
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56565",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56565,
+   "texte": "🚨💣 DERNIÈRE MINUTE : Arsenal a discuté en interne du cas de Vini Jr. la semaine dernière lors d’une réunion. 👀🇧🇷\n\n( HandofArsenal )",
+   "ts": 1798117537.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "Arsenal s'intéresse au cas Vinicius Jr"
+  },
+  {
+   "cle": "RealMadrid_Fra:56557",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56557,
+   "texte": "🚨 Les 100 meilleurs footballeurs masculins du monde en 2026 (positions 1 à 20). \n\nguardian\n\n3 - Kylian Mbappé\n6 - Jude Bellingham",
+   "ts": 1798110081.0,
+   "score": 7,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "Mbappé et Bellingham dans le top 10"
+  },
+  {
+   "cle": "RealMadrid_Fra:56560",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56560,
+   "texte": "🚨 Mariano : « Au Real Madrid, on s'entraînait aux remontées. S'il restait une minute à un match d'entraînement, on la prolongeait à cinq. Le match ne se terminait que lorsqu'un but était marqué. »",
+   "ts": 1798114873.0,
+   "score": 6,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "Mariano raconte l'entraînement des remontées"
+  }
+ ],
  "compteur": {
   "jour": "2026-12-24",
-  "nb": 5
+  "nb": 9
  },
- "dernier_creneau": "2026-12-24T10:36:00-04:00"
+ "dernier_creneau": "2026-12-24T17:10:00-04:00"
 }
