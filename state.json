@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56590
+  "RealMadrid_Fra": 56593
  },
  "sujets_recents": [
   {
@@ -87,28 +87,6 @@
    "urgent": false,
    "type": "declaration",
    "sujet": "arda guler declare son amour au club"
-  },
-  {
-   "cle": "RealMadrid_Fra:56565",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56565,
-   "texte": "🚨💣 DERNIÈRE MINUTE : Arsenal a discuté en interne du cas de Vini Jr. la semaine dernière lors d’une réunion. 👀🇧🇷\n\n( HandofArsenal )",
-   "ts": 1798117537.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "Arsenal s'intéresse au cas Vinicius Jr"
-  },
-  {
-   "cle": "RealMadrid_Fra:56560",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56560,
-   "texte": "🚨 Mariano : « Au Real Madrid, on s'entraînait aux remontées. S'il restait une minute à un match d'entraînement, on la prolongeait à cinq. Le match ne se terminait que lorsqu'un but était marqué. »",
-   "ts": 1798114873.0,
-   "score": 6,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "Mariano raconte l'entraînement des remontées"
   }
  ],
  "compteur": {
