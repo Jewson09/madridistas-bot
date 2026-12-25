@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56615
+  "RealMadrid_Fra": 56633
  },
  "sujets_recents": [
   {
@@ -71,12 +71,92 @@
   {
    "sujet": "eden hazard compare ses qualités à ronaldo",
    "ts": 1798217456.747793
+  },
+  {
+   "sujet": "mason mount valide le controle de modric",
+   "ts": 1798235565.406521
+  },
+  {
+   "sujet": "statistiques impressionnantes de dean huijsen",
+   "ts": 1798235565.406521
+  },
+  {
+   "sujet": "reunion real fiorentina pour franco mastantuono",
+   "ts": 1798235565.406521
+  },
+  {
+   "sujet": "nico paz tranchera son avenir cet ete",
+   "ts": 1798235565.406521
+  },
+  {
+   "sujet": "huijsen parmi les meilleurs en duels",
+   "ts": 1798235565.406521
+  },
+  {
+   "sujet": "fabrizio romano calme les rumeurs vinicius",
+   "ts": 1798235565.406521
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56627",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56627,
+   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid et la Fiorentina se rencontreront en début de semaine prochaine pour discuter de l’avenir de Franco Mastantuono. \n\nDiMarzio",
+   "ts": 1798230129.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "reunion real fiorentina pour franco mastantuono"
+  },
+  {
+   "cle": "RealMadrid_Fra:56625",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56625,
+   "texte": "🚨🇦🇷 INFO DE DERNIÈRE MINUTE : Nico Paz prendra une décision finale concernant son avenir à la FIN de la saison.\n\nIl ira soit au Real Madrid, soit en Premier League. \n\nFabrizioRomano",
+   "ts": 1798228743.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "nico paz tranchera son avenir cet ete"
+  },
+  {
+   "cle": "RealMadrid_Fra:56616",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56616,
+   "texte": "🚨 FabrizioRomano : « La situation avec Vini Jr. est CALME.\n\nIl n'y a AUCUNE offre concrète ni aucune discussion.\n\nTous les acteurs de cette histoire – Vini lui-même, José Mourinho et les dirigeants du Real Madrid – s'attendent à ce que Vini soit vraiment précieux lors de la seconde moitié de la saison.\n\nSi d'ici la fin du mercato hivernal, le Real Madrid change d'avis et met Vini Jr. en vente, on verra bien, mais pour l'instant, ce n'est pas le cas.\n\nCette histoire de Vini Jr., c'est surtout du baratin d'agents et de professionnels du secteur.",
+   "ts": 1798218216.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "fabrizio romano calme les rumeurs vinicius"
+  },
+  {
+   "cle": "RealMadrid_Fra:56632",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56632,
+   "texte": "🚨🗣️ Mason Mount : « Le contrôle de Luka Modric ou la vision d'Iniesta ? »\n\n« Le contrôle de Modric. » \n\nunisportlife",
+   "ts": 1798232999.0,
+   "score": 6,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mason mount valide le controle de modric"
+  },
+  {
+   "cle": "RealMadrid_Fra:56620",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56620,
+   "texte": "🚨 Dean Huijsen fait partie des 7 % meilleurs défenseurs centraux des 5 grands championnats européens en termes de duels gagnés. 💪",
+   "ts": 1798221547.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "huijsen parmi les meilleurs en duels"
+  }
+ ],
  "compteur": {
   "jour": "2026-12-25",
-  "nb": 2
+  "nb": 3
  },
- "dernier_creneau": "2026-12-25T13:51:00-04:00"
+ "dernier_creneau": "2026-12-25T18:01:00-04:00"
 }
