@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56593
+  "RealMadrid_Fra": 56602
  },
  "sujets_recents": [
   {
@@ -65,33 +65,10 @@
    "ts": 1798150360.323558
   }
  ],
- "en_attente": [
-  {
-   "cle": "RealMadrid_Fra:56584",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56584,
-   "texte": "🚨 Vini Jr :\n\n« Messi ou Cristiano ? LES DEUX.\nL’adversaire le plus difficile à affronter ? Messi.\nQui est mon idole ? Ronaldo. Cristiano ou R9 ? Les deux (rires). »",
-   "ts": 1798138890.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "vinicius junior tranche entre messi et ronaldo"
-  },
-  {
-   "cle": "RealMadrid_Fra:56577",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56577,
-   "texte": "🚨🔙 Arda Güler : « Quand on vous présente comme un joueur du Real Madrid, c’est comme une CÉRÉMONIE DE MARIAGE.\n\nVotre contrat est de 6 ans, mais l'idée est de rester ensemble POUR TOUJOURS. 🤍",
-   "ts": 1798134159.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "arda guler declare son amour au club"
-  }
- ],
+ "en_attente": [],
  "compteur": {
-  "jour": "2026-12-24",
-  "nb": 10
+  "jour": "2026-12-25",
+  "nb": 0
  },
  "dernier_creneau": "2026-12-24T18:44:00-04:00"
 }
