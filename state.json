@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56633
+  "RealMadrid_Fra": 56662
  },
  "sujets_recents": [
   {
@@ -95,68 +95,93 @@
   {
    "sujet": "fabrizio romano calme les rumeurs vinicius",
    "ts": 1798235565.406521
+  },
+  {
+   "sujet": "Tchouaméni parmi les meilleurs intercepteurs européens",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Statistiques historiques de Cristiano Ronaldo en Liga",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Trent Alexander-Arnold ne partira pas en janvier",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Comparaison des débuts de Mourinho au Real",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Vinicius Junior impressionne par ses statistiques 2026",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Mourinho et le Real croient en Camavinga",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Joueurs du Real parcourant le plus de distance",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Temps de jeu réduit pour certains joueurs",
+   "ts": 1798274173.602543
+  },
+  {
+   "sujet": "Joueurs les plus utilisés cette saison",
+   "ts": 1798274173.602543
   }
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56627",
+   "cle": "RealMadrid_Fra:56651",
    "source": "RealMadrid_Fra",
-   "msg_id": 56627,
-   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid et la Fiorentina se rencontreront en début de semaine prochaine pour discuter de l’avenir de Franco Mastantuono. \n\nDiMarzio",
-   "ts": 1798230129.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "reunion real fiorentina pour franco mastantuono"
-  },
-  {
-   "cle": "RealMadrid_Fra:56625",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56625,
-   "texte": "🚨🇦🇷 INFO DE DERNIÈRE MINUTE : Nico Paz prendra une décision finale concernant son avenir à la FIN de la saison.\n\nIl ira soit au Real Madrid, soit en Premier League. \n\nFabrizioRomano",
-   "ts": 1798228743.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "nico paz tranchera son avenir cet ete"
-  },
-  {
-   "cle": "RealMadrid_Fra:56616",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56616,
-   "texte": "🚨 FabrizioRomano : « La situation avec Vini Jr. est CALME.\n\nIl n'y a AUCUNE offre concrète ni aucune discussion.\n\nTous les acteurs de cette histoire – Vini lui-même, José Mourinho et les dirigeants du Real Madrid – s'attendent à ce que Vini soit vraiment précieux lors de la seconde moitié de la saison.\n\nSi d'ici la fin du mercato hivernal, le Real Madrid change d'avis et met Vini Jr. en vente, on verra bien, mais pour l'instant, ce n'est pas le cas.\n\nCette histoire de Vini Jr., c'est surtout du baratin d'agents et de professionnels du secteur.",
-   "ts": 1798218216.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "fabrizio romano calme les rumeurs vinicius"
-  },
-  {
-   "cle": "RealMadrid_Fra:56632",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56632,
-   "texte": "🚨🗣️ Mason Mount : « Le contrôle de Luka Modric ou la vision d'Iniesta ? »\n\n« Le contrôle de Modric. » \n\nunisportlife",
-   "ts": 1798232999.0,
-   "score": 6,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "mason mount valide le controle de modric"
-  },
-  {
-   "cle": "RealMadrid_Fra:56620",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56620,
-   "texte": "🚨 Dean Huijsen fait partie des 7 % meilleurs défenseurs centraux des 5 grands championnats européens en termes de duels gagnés. 💪",
-   "ts": 1798221547.0,
+   "msg_id": 56651,
+   "texte": "🚨 Les 25 premiers matchs de José Mourinho lors de son premier passage comparés à aujourd'hui :\n\n• Victoires : 20 - 21\n• Matchs nuls : 4 - 1\n• Pertes : 1 à 3\n• Buts marqués : 67 - 72\n• Buts encaissés : 15 - 25\n• Nombre de draps propres : 15 - 7\n• Pourcentage de victoires : 80 - 84\n\nL'unique. 🧠",
+   "ts": 1798272142.0,
    "score": 6,
    "urgent": false,
    "type": "stat",
-   "sujet": "huijsen parmi les meilleurs en duels"
+   "sujet": "Comparaison des débuts de Mourinho au Real"
+  },
+  {
+   "cle": "RealMadrid_Fra:56638",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56638,
+   "texte": "🚨 STATISTIQUE : Les 3 joueurs qui courent le plus par 90 minutes en Ligue des champions pour le Real Madrid :\n\n1. Bernardo Silva (13,31 km)\n2. Aurélien Tchouaméni (12,18km)\n3. Alvaro Carreras (12,07 km)\n\nmarca",
+   "ts": 1798269661.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "Joueurs du Real parcourant le plus de distance"
+  },
+  {
+   "cle": "RealMadrid_Fra:56636",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56636,
+   "texte": "🚨 Les joueurs du Real Madrid ayant le moins de minutes de jeu cette saison :\n\n1. Ferland Mendy (19)\n2. Thiago Pitarch (75)\n3. Andriy Lunin (180)\n4. Carlos Espí (202)\n5. Eder Militão (238)\n\ndiarioas",
+   "ts": 1798269317.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "Temps de jeu réduit pour certains joueurs"
+  },
+  {
+   "cle": "RealMadrid_Fra:56634",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56634,
+   "texte": "🚨 Joueurs du Real Madrid ayant joué le plus de minutes cette saison :\n\n1. Thibaut Courtois (2070)\n2. Kylian Mbappé (2061)\n3. Jude Bellingham (1882)\n4. Fede Valverde (1843)\n5. Marc Cucurella (1669)\n6. Doyen Huijsen (1619)\n7. Ibrahima Konaté (1575)\n8. Arda Güler (1475)\n9. Yan Diomandé (1435)\n10. Viní Jr. (1432)\n\ndiarioas",
+   "ts": 1798269060.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "Joueurs les plus utilisés cette saison"
   }
  ],
  "compteur": {
-  "jour": "2026-12-25",
-  "nb": 3
+  "jour": "2026-12-26",
+  "nb": 5
  },
- "dernier_creneau": "2026-12-25T18:01:00-04:00"
+ "dernier_creneau": "2026-12-26T08:28:00-04:00"
 }
