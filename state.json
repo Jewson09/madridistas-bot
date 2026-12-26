@@ -1,21 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56697
+  "RealMadrid_Fra": 56704
  },
  "sujets_recents": [
-  {
-   "sujet": "vinicius junior tranche entre messi et ronaldo",
-   "ts": 1798150360.323558
-  },
-  {
-   "sujet": "endrick souhaite toujours rejoindre ac milan",
-   "ts": 1798150360.323558
-  },
-  {
-   "sujet": "arda guler declare son amour au club",
-   "ts": 1798150360.323558
-  },
   {
    "sujet": "cristiano ronaldo élit bernabéu meilleur stade",
    "ts": 1798217456.747793
@@ -131,19 +119,42 @@
   {
    "sujet": "aucun mouvement prevu au mercato d hiver",
    "ts": 1798313374.2007
+  },
+  {
+   "sujet": "Real Madrid en pourparlers pour Thiago Pitarch",
+   "ts": 1798325940.73602
+  },
+  {
+   "sujet": "Florentino Perez interesse par Michael Olise",
+   "ts": 1798325940.73602
+  },
+  {
+   "sujet": "Dementi sur un transfert de Vinicius Jr",
+   "ts": 1798325940.73602
   }
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56666",
+   "cle": "RealMadrid_Fra:56703",
    "source": "RealMadrid_Fra",
-   "msg_id": 56666,
-   "texte": "🚨 DERNIÈRE MINUTE : Denzel Dumfries et Trent Alexander-Arnold sont MÉCHANTS de leurs rôles au Real Madrid.\n\nLeurs proches affirment qu'ils ne partiront PAS en janvier et qu'ils veulent se battre pour conserver leur place. \n\nMarioCortegana",
-   "ts": 1798275727.0,
-   "score": 8,
+   "msg_id": 56703,
+   "texte": "🚨 INFO DE DERNIÈRE MINUTE : Le Real Madrid et le Racing sont en pourparlers concernant un PRÊT SIMPLE pour THIAGO PITARCH.\n\nLe feu vert de José Mourinho est nécessaire, mais l'accord est sérieusement envisagé. \n\nMarioCortegana",
+   "ts": 1798324388.0,
+   "score": 7,
    "urgent": false,
    "type": "rumeur",
-   "sujet": "dumfries et alexander arnold restent en janvier"
+   "sujet": "Real Madrid en pourparlers pour Thiago Pitarch"
+  },
+  {
+   "cle": "RealMadrid_Fra:56699",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56699,
+   "texte": "🚨💣 CONFIRMÉ : Florentino Pérez est ABSOLUMENT AMOUREUX de MICHAEL OLISE !\n\nIl ne peut détacher son regard du Français.\n\nLe Real Madrid suit de très près sa situation au Bayern et la possibilité qu'il prolonge son contrat. 🇫🇷\n\nMatteMoretto",
+   "ts": 1798317258.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "Florentino Perez interesse par Michael Olise"
   },
   {
    "cle": "RealMadrid_Fra:56691",
@@ -157,59 +168,15 @@
    "sujet": "xabi alonso veut jacobo ramon a chelsea"
   },
   {
-   "cle": "RealMadrid_Fra:56685",
+   "cle": "RealMadrid_Fra:56698",
    "source": "RealMadrid_Fra",
-   "msg_id": 56685,
-   "texte": "🚨🗣️ Denzel Dumfries : « J’ai passé de formidables années à l’Inter. Je m’y sentais très bien et je n’avais pas forcément envie de partir.\n\nMais quand le Real Madrid m’a appelé, j’ai tout de suite su : je voulais relever ce défi. » \n\nVI_nl",
-   "ts": 1798287844.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "denzel dumfries revient sur sa signature au real"
-  },
-  {
-   "cle": "RealMadrid_Fra:56683",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56683,
-   "texte": "🚨 INFO DE DERNIÈRE MINUTE : Endrick a décidé de rester au Real Madrid. Le feuilleton est terminé.\n\ngeglobo",
-   "ts": 1798286897.0,
-   "score": 7,
-   "urgent": false,
-   "type": "transfert",
-   "sujet": "endrick decide de rester au real madrid"
-  },
-  {
-   "cle": "RealMadrid_Fra:56682",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56682,
-   "texte": "🚨🗣️ Denzel Dumfries sur son temps de jeu au Real Madrid :\n\n« Je joue moins au Real Madrid que je ne le voudrais. Mais c’est à moi de décider comment cela m’affecte et comment j’y fais face. »\n\n« Je joue pour le plus grand club du monde, la concurrence est féroce, mais je vais relever le défi. »",
-   "ts": 1798286369.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "denzel dumfries s exprime sur son temps de jeu"
-  },
-  {
-   "cle": "RealMadrid_Fra:56670",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56670,
-   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid souhaite RENFORCER sa DÉFENSE ou son MILIEU DE TERRAIN l'été prochain.\n\nLeurs plans de transfert ne sont PAS encore à un stade avancé.  \n\nMarioCortegana",
-   "ts": 1798276361.0,
-   "score": 7,
+   "msg_id": 56698,
+   "texte": "🚨 Arsenal et le Real Madrid ont tous deux nié avoir eu des discussions concernant un éventuel transfert de Vinicius Jr.\n\nCependant, des intermédiaires auraient contacté Arsenal pour explorer la possibilité d’un prêt en janvier.\n\nGraemeBailey",
+   "ts": 1798315200.0,
+   "score": 6,
    "urgent": false,
    "type": "rumeur",
-   "sujet": "le real vise un defenseur et un milieu"
-  },
-  {
-   "cle": "RealMadrid_Fra:56664",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56664,
-   "texte": "🚨 CONFIRMÉ : Le Real Madrid et José Mourinho ont ACCORDÉ pour essayer de garder l'effectif tel qu'il est en janvier.\n\nPas d'arrivées ni de départs. \n\nMarioCortegana",
-   "ts": 1798275393.0,
-   "score": 7,
-   "urgent": false,
-   "type": "transfert",
-   "sujet": "aucun mouvement prevu au mercato d hiver"
+   "sujet": "Dementi sur un transfert de Vinicius Jr"
   },
   {
    "cle": "RealMadrid_Fra:56690",
@@ -221,17 +188,6 @@
    "urgent": false,
    "type": "avis",
    "sujet": "les six principes tactiques de jose mourinho"
-  },
-  {
-   "cle": "RealMadrid_Fra:56672",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56672,
-   "texte": "🚨 DERNIÈRE MINUTE : Jacobo Ramón est ATTIRÉ par un transfert en Premier League.\n\nIl devrait quitter Best of You, une agence très proche du Real Madrid, pour rejoindre CAA Base. \n\nMarioCortegana",
-   "ts": 1798276739.0,
-   "score": 6,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "jacobo ramon attire par la premier league"
   }
  ],
  "compteur": {
