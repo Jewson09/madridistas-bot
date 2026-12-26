@@ -1,57 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56662
+  "RealMadrid_Fra": 56697
  },
  "sujets_recents": [
-  {
-   "sujet": "retour de rodrygo prevu le mois prochain",
-   "ts": 1798109934.158261
-  },
-  {
-   "sujet": "le real madrid souhaite prolonger rodrygo",
-   "ts": 1798109934.158261
-  },
-  {
-   "sujet": "le real felicite ronaldo pour son titre",
-   "ts": 1798109934.158261
-  },
-  {
-   "sujet": "le real veut maintenir le pret mastantuono",
-   "ts": 1798109934.158261
-  },
-  {
-   "sujet": "statistiques impressionnantes de arda guler cette saison",
-   "ts": 1798109934.158261
-  },
-  {
-   "sujet": "Araujo évoque ses duels contre Vinicius",
-   "ts": 1798133924.740417
-  },
-  {
-   "sujet": "Le Real Madrid cible Michael Olise",
-   "ts": 1798133924.740417
-  },
-  {
-   "sujet": "Prolongation de Jude Bellingham en janvier",
-   "ts": 1798133924.740417
-  },
-  {
-   "sujet": "Arsenal s'intéresse au cas Vinicius Jr",
-   "ts": 1798133924.740417
-  },
-  {
-   "sujet": "Tensions entre Mastantuono et la Fiorentina",
-   "ts": 1798133924.740417
-  },
-  {
-   "sujet": "Mariano raconte l'entraînement des remontées",
-   "ts": 1798133924.740417
-  },
-  {
-   "sujet": "Mbappé et Bellingham dans le top 10",
-   "ts": 1798133924.740417
-  },
   {
    "sujet": "vinicius junior tranche entre messi et ronaldo",
    "ts": 1798150360.323558
@@ -131,57 +83,160 @@
   {
    "sujet": "Joueurs les plus utilisés cette saison",
    "ts": 1798274173.602543
+  },
+  {
+   "sujet": "xabi alonso veut jacobo ramon a chelsea",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "les six principes tactiques de jose mourinho",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "blessure et transfert annule pour raul asencio",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "denzel dumfries revient sur sa signature au real",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "endrick decide de rester au real madrid",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "denzel dumfries s exprime sur son temps de jeu",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "accord de prolongation pour jude bellingham",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "le real madrid compte sur vinicius junior",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "jacobo ramon attire par la premier league",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "le real vise un defenseur et un milieu",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "dumfries et alexander arnold restent en janvier",
+   "ts": 1798313374.2007
+  },
+  {
+   "sujet": "aucun mouvement prevu au mercato d hiver",
+   "ts": 1798313374.2007
   }
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56651",
+   "cle": "RealMadrid_Fra:56666",
    "source": "RealMadrid_Fra",
-   "msg_id": 56651,
-   "texte": "🚨 Les 25 premiers matchs de José Mourinho lors de son premier passage comparés à aujourd'hui :\n\n• Victoires : 20 - 21\n• Matchs nuls : 4 - 1\n• Pertes : 1 à 3\n• Buts marqués : 67 - 72\n• Buts encaissés : 15 - 25\n• Nombre de draps propres : 15 - 7\n• Pourcentage de victoires : 80 - 84\n\nL'unique. 🧠",
-   "ts": 1798272142.0,
-   "score": 6,
+   "msg_id": 56666,
+   "texte": "🚨 DERNIÈRE MINUTE : Denzel Dumfries et Trent Alexander-Arnold sont MÉCHANTS de leurs rôles au Real Madrid.\n\nLeurs proches affirment qu'ils ne partiront PAS en janvier et qu'ils veulent se battre pour conserver leur place. \n\nMarioCortegana",
+   "ts": 1798275727.0,
+   "score": 8,
    "urgent": false,
-   "type": "stat",
-   "sujet": "Comparaison des débuts de Mourinho au Real"
+   "type": "rumeur",
+   "sujet": "dumfries et alexander arnold restent en janvier"
   },
   {
-   "cle": "RealMadrid_Fra:56638",
+   "cle": "RealMadrid_Fra:56691",
    "source": "RealMadrid_Fra",
-   "msg_id": 56638,
-   "texte": "🚨 STATISTIQUE : Les 3 joueurs qui courent le plus par 90 minutes en Ligue des champions pour le Real Madrid :\n\n1. Bernardo Silva (13,31 km)\n2. Aurélien Tchouaméni (12,18km)\n3. Alvaro Carreras (12,07 km)\n\nmarca",
-   "ts": 1798269661.0,
-   "score": 6,
+   "msg_id": 56691,
+   "texte": "🚨 NOUVEAU : Xabi Alonso souhaite recruter Jacobo Ramon pour Chelsea en janvier.\n\nCependant, le Real Madrid ne le permettra PAS. \n\ndiarioas",
+   "ts": 1798297801.0,
+   "score": 7,
    "urgent": false,
-   "type": "stat",
-   "sujet": "Joueurs du Real parcourant le plus de distance"
+   "type": "rumeur",
+   "sujet": "xabi alonso veut jacobo ramon a chelsea"
   },
   {
-   "cle": "RealMadrid_Fra:56636",
+   "cle": "RealMadrid_Fra:56685",
    "source": "RealMadrid_Fra",
-   "msg_id": 56636,
-   "texte": "🚨 Les joueurs du Real Madrid ayant le moins de minutes de jeu cette saison :\n\n1. Ferland Mendy (19)\n2. Thiago Pitarch (75)\n3. Andriy Lunin (180)\n4. Carlos Espí (202)\n5. Eder Militão (238)\n\ndiarioas",
-   "ts": 1798269317.0,
-   "score": 6,
+   "msg_id": 56685,
+   "texte": "🚨🗣️ Denzel Dumfries : « J’ai passé de formidables années à l’Inter. Je m’y sentais très bien et je n’avais pas forcément envie de partir.\n\nMais quand le Real Madrid m’a appelé, j’ai tout de suite su : je voulais relever ce défi. » \n\nVI_nl",
+   "ts": 1798287844.0,
+   "score": 7,
    "urgent": false,
-   "type": "stat",
-   "sujet": "Temps de jeu réduit pour certains joueurs"
+   "type": "declaration",
+   "sujet": "denzel dumfries revient sur sa signature au real"
   },
   {
-   "cle": "RealMadrid_Fra:56634",
+   "cle": "RealMadrid_Fra:56683",
    "source": "RealMadrid_Fra",
-   "msg_id": 56634,
-   "texte": "🚨 Joueurs du Real Madrid ayant joué le plus de minutes cette saison :\n\n1. Thibaut Courtois (2070)\n2. Kylian Mbappé (2061)\n3. Jude Bellingham (1882)\n4. Fede Valverde (1843)\n5. Marc Cucurella (1669)\n6. Doyen Huijsen (1619)\n7. Ibrahima Konaté (1575)\n8. Arda Güler (1475)\n9. Yan Diomandé (1435)\n10. Viní Jr. (1432)\n\ndiarioas",
-   "ts": 1798269060.0,
+   "msg_id": 56683,
+   "texte": "🚨 INFO DE DERNIÈRE MINUTE : Endrick a décidé de rester au Real Madrid. Le feuilleton est terminé.\n\ngeglobo",
+   "ts": 1798286897.0,
+   "score": 7,
+   "urgent": false,
+   "type": "transfert",
+   "sujet": "endrick decide de rester au real madrid"
+  },
+  {
+   "cle": "RealMadrid_Fra:56682",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56682,
+   "texte": "🚨🗣️ Denzel Dumfries sur son temps de jeu au Real Madrid :\n\n« Je joue moins au Real Madrid que je ne le voudrais. Mais c’est à moi de décider comment cela m’affecte et comment j’y fais face. »\n\n« Je joue pour le plus grand club du monde, la concurrence est féroce, mais je vais relever le défi. »",
+   "ts": 1798286369.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "denzel dumfries s exprime sur son temps de jeu"
+  },
+  {
+   "cle": "RealMadrid_Fra:56670",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56670,
+   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid souhaite RENFORCER sa DÉFENSE ou son MILIEU DE TERRAIN l'été prochain.\n\nLeurs plans de transfert ne sont PAS encore à un stade avancé.  \n\nMarioCortegana",
+   "ts": 1798276361.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "le real vise un defenseur et un milieu"
+  },
+  {
+   "cle": "RealMadrid_Fra:56664",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56664,
+   "texte": "🚨 CONFIRMÉ : Le Real Madrid et José Mourinho ont ACCORDÉ pour essayer de garder l'effectif tel qu'il est en janvier.\n\nPas d'arrivées ni de départs. \n\nMarioCortegana",
+   "ts": 1798275393.0,
+   "score": 7,
+   "urgent": false,
+   "type": "transfert",
+   "sujet": "aucun mouvement prevu au mercato d hiver"
+  },
+  {
+   "cle": "RealMadrid_Fra:56690",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56690,
+   "texte": "🚨 NOUVEAU : José Mourinho a 6 « commandements » pour l’équipe :\n\n1. Réduire les distances : Une équipe plus compacte pour fermer les espaces centraux et faciliter le pressing, selon la devise : « Ne vous dispersez pas ».\n\n2. La défense est la responsabilité de TOUS : La défense ne concerne pas seulement les défenseurs et le gardien, elle commence par les ATTAQUANTS.\n\n3. Réagir après la perte du ballon : Un pressing collectif immédiat pour empêcher les contres, dans le style du « gegenpressing » de Jürgen Klopp.\n\n4. Défendre avec le ballon : La possession ne sert pas seulement à créer des occasions, mais aussi à défendre, ce qui montre l’importance de Bernardo Silva.\n\n5. L’équilibre au milieu de terrain : Un groupe de milieux de terrain varié et complémentaire : Tchouaméni, Camavinga, Bellingham, Güler, Bernardo et Thiago, avec Valverde qui joue aussi en latéral.\n\n6. Savoir ce qu’il faut : Retrouver l’ADN du Real Madrid, comme en témoignent les buts victorieux inscrits à la dernière minute contre l’Espanyol, Elche, Barcelone, la Roma et l’AEK Athènes. \n\ndiarioas",
+   "ts": 1798294595.0,
    "score": 6,
    "urgent": false,
-   "type": "stat",
-   "sujet": "Joueurs les plus utilisés cette saison"
+   "type": "avis",
+   "sujet": "les six principes tactiques de jose mourinho"
+  },
+  {
+   "cle": "RealMadrid_Fra:56672",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56672,
+   "texte": "🚨 DERNIÈRE MINUTE : Jacobo Ramón est ATTIRÉ par un transfert en Premier League.\n\nIl devrait quitter Best of You, une agence très proche du Real Madrid, pour rejoindre CAA Base. \n\nMarioCortegana",
+   "ts": 1798276739.0,
+   "score": 6,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "jacobo ramon attire par la premier league"
   }
  ],
  "compteur": {
   "jour": "2026-12-26",
-  "nb": 5
+  "nb": 8
  },
- "dernier_creneau": "2026-12-26T08:28:00-04:00"
+ "dernier_creneau": "2026-12-26T18:20:00-04:00"
 }
