@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56705
+  "RealMadrid_Fra": 56717
  },
  "sujets_recents": [
   {
@@ -135,57 +135,55 @@
   {
    "sujet": "declaration raul asencio sur avenir endrick",
    "ts": 1798338412.818139
+  },
+  {
+   "sujet": "regularite de marc cucurella au real madrid",
+   "ts": 1798363161.307777
+  },
+  {
+   "sujet": "mourinho a fait pression pour marc cucurella",
+   "ts": 1798363161.307777
+  },
+  {
+   "sujet": "progression des chances creees par arda guler",
+   "ts": 1798363161.307777
+  },
+  {
+   "sujet": "asencio reste serein concernant le retard au classement",
+   "ts": 1798363161.307777
+  },
+  {
+   "sujet": "raul asencio considere jose mourinho comme un pere",
+   "ts": 1798363161.307777
   }
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56703",
+   "cle": "RealMadrid_Fra:56706",
    "source": "RealMadrid_Fra",
-   "msg_id": 56703,
-   "texte": "🚨 INFO DE DERNIÈRE MINUTE : Le Real Madrid et le Racing sont en pourparlers concernant un PRÊT SIMPLE pour THIAGO PITARCH.\n\nLe feu vert de José Mourinho est nécessaire, mais l'accord est sérieusement envisagé. \n\nMarioCortegana",
-   "ts": 1798324388.0,
+   "msg_id": 56706,
+   "texte": "🚨🗣️ Raul Asensio : « José Mourinho est comme un père pour nous. \n\ndiarioas",
+   "ts": 1798355184.0,
    "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "Real Madrid en pourparlers pour Thiago Pitarch"
-  },
-  {
-   "cle": "RealMadrid_Fra:56699",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56699,
-   "texte": "🚨💣 CONFIRMÉ : Florentino Pérez est ABSOLUMENT AMOUREUX de MICHAEL OLISE !\n\nIl ne peut détacher son regard du Français.\n\nLe Real Madrid suit de très près sa situation au Bayern et la possibilité qu'il prolonge son contrat. 🇫🇷\n\nMatteMoretto",
-   "ts": 1798317258.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "Florentino Perez interesse par Michael Olise"
-  },
-  {
-   "cle": "RealMadrid_Fra:56705",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56705,
-   "texte": "🚨 Raul Assncio à propos de la demande d'Endrick de quitter le Real Madrid : « Si José Mourinho vous demande de rester, vous ne pouvez pas faire la sourde oreille. »",
-   "ts": 1798326183.0,
-   "score": 6,
    "urgent": false,
    "type": "declaration",
-   "sujet": "declaration raul asencio sur avenir endrick"
+   "sujet": "raul asencio considere jose mourinho comme un pere"
   },
   {
-   "cle": "RealMadrid_Fra:56698",
+   "cle": "RealMadrid_Fra:56711",
    "source": "RealMadrid_Fra",
-   "msg_id": 56698,
-   "texte": "🚨 Arsenal et le Real Madrid ont tous deux nié avoir eu des discussions concernant un éventuel transfert de Vinicius Jr.\n\nCependant, des intermédiaires auraient contacté Arsenal pour explorer la possibilité d’un prêt en janvier.\n\nGraemeBailey",
-   "ts": 1798315200.0,
+   "msg_id": 56711,
+   "texte": "🚨 Lorsque José Mourinho est arrivé au Real Madrid, il voulait un latéral solide défensivement et doté de prouesses offensives.\n\nC'est lui qui a décidé de faire pression sérieusement pour Marc Cucurella. \n\nmarca",
+   "ts": 1798358438.0,
    "score": 6,
    "urgent": false,
    "type": "rumeur",
-   "sujet": "Dementi sur un transfert de Vinicius Jr"
+   "sujet": "mourinho a fait pression pour marc cucurella"
   }
  ],
  "compteur": {
-  "jour": "2026-12-26",
-  "nb": 8
+  "jour": "2026-12-27",
+  "nb": 3
  },
- "dernier_creneau": "2026-12-26T18:20:00-04:00"
+ "dernier_creneau": "2026-12-27T08:03:00-04:00"
 }
