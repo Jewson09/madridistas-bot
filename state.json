@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56717
+  "RealMadrid_Fra": 56757
  },
  "sujets_recents": [
   {
@@ -155,9 +155,78 @@
   {
    "sujet": "raul asencio considere jose mourinho comme un pere",
    "ts": 1798363161.307777
+  },
+  {
+   "sujet": "pret de thiago pitarch autorise par mourinho",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "real madrid troisieme meilleure defense europeenne",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "aucune crise interne au real madrid cette saison",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "carlos espi decisif dans les fins de match",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "bilan compare du real madrid a ce stade",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "mikel arteta souligne la force du real madrid",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "huit joueurs du real madrid dans le top cent",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "jude bellingham domine les duels en liga",
+   "ts": 1798388699.557055
+  },
+  {
+   "sujet": "jj gabriel premier renfort hivernal du real",
+   "ts": 1798388699.557055
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56743",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56743,
+   "texte": "🚨 Le Real Madrid à ce stade (25 matchs) en 25/26 par rapport à cette saison :\n\n• Points en Liga : 42 contre 43\n• Classement en Liga : 2e contre 2e\n• Classement en Ligue des champions : 7e contre 1er\n• Points en Ligue des champions : 12 contre 18\n• Victoires : 18 contre 21\n• Buts : 52 contre 72 (!)\n• Nuls : 3 contre 1\n• Défaites : 4 contre 3\n\n⚪️",
+   "ts": 1798372752.0,
+   "score": 7,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "bilan compare du real madrid a ce stade"
+  },
+  {
+   "cle": "RealMadrid_Fra:56740",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56740,
+   "texte": "🚨🗣️ Jamie Carragher : Quelle est la différence entre la Ligue des champions et la Premier League ?\n\n🗣️ Mikel Arteta : Dès que vous faites une erreur en Ligue des Champions, vous êtes immédiatement puni et nous l'avons subi contre le Real Madrid (rires).\n\nC'était un niveau de capacité vraiment différent pour définir les matchs individuellement, un niveau que l'on ne voit pas très souvent. \n\nSkySportsPL",
+   "ts": 1798371719.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mikel arteta souligne la force du real madrid"
+  },
+  {
+   "cle": "RealMadrid_Fra:56727",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56727,
+   "texte": "🚨 Joueurs ayant remporté le plus de duels en Liga 2026/27 :\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 JUDE BELLINGHAM - 128\n🇪🇸 Juan Iglesias - 113\n🇪🇸 David Larrubia - 110\n🇨🇮 YAN DIOMANDÉ - 108\n🇪🇸 Lamine Yamal - 106\n\n💪💪",
+   "ts": 1798367537.0,
+   "score": 7,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "jude bellingham domine les duels en liga"
+  },
   {
    "cle": "RealMadrid_Fra:56706",
    "source": "RealMadrid_Fra",
@@ -168,6 +237,39 @@
    "urgent": false,
    "type": "declaration",
    "sujet": "raul asencio considere jose mourinho comme un pere"
+  },
+  {
+   "cle": "RealMadrid_Fra:56745",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56745,
+   "texte": "🚨 NOUVEAU : L’ambiance au Real Madrid est actuellement COMPLÈTEMENT DIFFÉRENTE de ce qu’elle était à la même période la saison dernière.\n\nLa saison dernière, c’était une « poudrière » prête à exploser, la relation de Xabi Alonso avec plusieurs joueurs clés étant dans une impasse.\n\nCette année, il n’y a AUCUNE crise interne. \n\nmarca",
+   "ts": 1798373778.0,
+   "score": 6,
+   "urgent": false,
+   "type": "autre",
+   "sujet": "aucune crise interne au real madrid cette saison"
+  },
+  {
+   "cle": "RealMadrid_Fra:56744",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56744,
+   "texte": "🚨 Carlos Espí mène le Real Madrid en matière d'égalisations tardives et de buts de la victoire cette saison (3).\n\nDécisif. 🇪🇸🌟",
+   "ts": 1798373563.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "carlos espi decisif dans les fins de match"
+  },
+  {
+   "cle": "RealMadrid_Fra:56732",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56732,
+   "texte": "🚨 Le Real Madrid compte 8 des 100 joueurs les plus précieux au monde. \n\nTransfermarkt",
+   "ts": 1798369105.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "huit joueurs du real madrid dans le top cent"
   },
   {
    "cle": "RealMadrid_Fra:56711",
@@ -183,7 +285,7 @@
  ],
  "compteur": {
   "jour": "2026-12-27",
-  "nb": 3
+  "nb": 6
  },
- "dernier_creneau": "2026-12-27T08:03:00-04:00"
+ "dernier_creneau": "2026-12-27T15:17:00-04:00"
 }
