@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56704
+  "RealMadrid_Fra": 56705
  },
  "sujets_recents": [
   {
@@ -131,6 +131,10 @@
   {
    "sujet": "Dementi sur un transfert de Vinicius Jr",
    "ts": 1798325940.73602
+  },
+  {
+   "sujet": "declaration raul asencio sur avenir endrick",
+   "ts": 1798338412.818139
   }
  ],
  "en_attente": [
@@ -157,15 +161,15 @@
    "sujet": "Florentino Perez interesse par Michael Olise"
   },
   {
-   "cle": "RealMadrid_Fra:56691",
+   "cle": "RealMadrid_Fra:56705",
    "source": "RealMadrid_Fra",
-   "msg_id": 56691,
-   "texte": "🚨 NOUVEAU : Xabi Alonso souhaite recruter Jacobo Ramon pour Chelsea en janvier.\n\nCependant, le Real Madrid ne le permettra PAS. \n\ndiarioas",
-   "ts": 1798297801.0,
-   "score": 7,
+   "msg_id": 56705,
+   "texte": "🚨 Raul Assncio à propos de la demande d'Endrick de quitter le Real Madrid : « Si José Mourinho vous demande de rester, vous ne pouvez pas faire la sourde oreille. »",
+   "ts": 1798326183.0,
+   "score": 6,
    "urgent": false,
-   "type": "rumeur",
-   "sujet": "xabi alonso veut jacobo ramon a chelsea"
+   "type": "declaration",
+   "sujet": "declaration raul asencio sur avenir endrick"
   },
   {
    "cle": "RealMadrid_Fra:56698",
@@ -177,17 +181,6 @@
    "urgent": false,
    "type": "rumeur",
    "sujet": "Dementi sur un transfert de Vinicius Jr"
-  },
-  {
-   "cle": "RealMadrid_Fra:56690",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56690,
-   "texte": "🚨 NOUVEAU : José Mourinho a 6 « commandements » pour l’équipe :\n\n1. Réduire les distances : Une équipe plus compacte pour fermer les espaces centraux et faciliter le pressing, selon la devise : « Ne vous dispersez pas ».\n\n2. La défense est la responsabilité de TOUS : La défense ne concerne pas seulement les défenseurs et le gardien, elle commence par les ATTAQUANTS.\n\n3. Réagir après la perte du ballon : Un pressing collectif immédiat pour empêcher les contres, dans le style du « gegenpressing » de Jürgen Klopp.\n\n4. Défendre avec le ballon : La possession ne sert pas seulement à créer des occasions, mais aussi à défendre, ce qui montre l’importance de Bernardo Silva.\n\n5. L’équilibre au milieu de terrain : Un groupe de milieux de terrain varié et complémentaire : Tchouaméni, Camavinga, Bellingham, Güler, Bernardo et Thiago, avec Valverde qui joue aussi en latéral.\n\n6. Savoir ce qu’il faut : Retrouver l’ADN du Real Madrid, comme en témoignent les buts victorieux inscrits à la dernière minute contre l’Espanyol, Elche, Barcelone, la Roma et l’AEK Athènes. \n\ndiarioas",
-   "ts": 1798294595.0,
-   "score": 6,
-   "urgent": false,
-   "type": "avis",
-   "sujet": "les six principes tactiques de jose mourinho"
   }
  ],
  "compteur": {
