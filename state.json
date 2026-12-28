@@ -1,33 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56768
+  "RealMadrid_Fra": 56771
  },
  "sujets_recents": [
-  {
-   "sujet": "mason mount valide le controle de modric",
-   "ts": 1798235565.406521
-  },
-  {
-   "sujet": "statistiques impressionnantes de dean huijsen",
-   "ts": 1798235565.406521
-  },
-  {
-   "sujet": "reunion real fiorentina pour franco mastantuono",
-   "ts": 1798235565.406521
-  },
-  {
-   "sujet": "nico paz tranchera son avenir cet ete",
-   "ts": 1798235565.406521
-  },
-  {
-   "sujet": "huijsen parmi les meilleurs en duels",
-   "ts": 1798235565.406521
-  },
-  {
-   "sujet": "fabrizio romano calme les rumeurs vinicius",
-   "ts": 1798235565.406521
-  },
   {
    "sujet": "Tchouaméni parmi les meilleurs intercepteurs européens",
    "ts": 1798274173.602543
@@ -183,41 +159,23 @@
   {
    "sujet": "jj gabriel premier renfort hivernal du real",
    "ts": 1798388699.557055
+  },
+  {
+   "sujet": "victoire du real madrid au clasico basket",
+   "ts": 1798418762.623301
   }
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56745",
+   "cle": "RealMadrid_Fra:56771",
    "source": "RealMadrid_Fra",
-   "msg_id": 56745,
-   "texte": "🚨 NOUVEAU : L’ambiance au Real Madrid est actuellement COMPLÈTEMENT DIFFÉRENTE de ce qu’elle était à la même période la saison dernière.\n\nLa saison dernière, c’était une « poudrière » prête à exploser, la relation de Xabi Alonso avec plusieurs joueurs clés étant dans une impasse.\n\nCette année, il n’y a AUCUNE crise interne. \n\nmarca",
-   "ts": 1798373778.0,
-   "score": 6,
+   "msg_id": 56771,
+   "texte": "🚨 Le Real Madrid remporte le Clásico de basket !",
+   "ts": 1798410369.0,
+   "score": 8,
    "urgent": false,
-   "type": "autre",
-   "sujet": "aucune crise interne au real madrid cette saison"
-  },
-  {
-   "cle": "RealMadrid_Fra:56744",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56744,
-   "texte": "🚨 Carlos Espí mène le Real Madrid en matière d'égalisations tardives et de buts de la victoire cette saison (3).\n\nDécisif. 🇪🇸🌟",
-   "ts": 1798373563.0,
-   "score": 6,
-   "urgent": false,
-   "type": "stat",
-   "sujet": "carlos espi decisif dans les fins de match"
-  },
-  {
-   "cle": "RealMadrid_Fra:56732",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56732,
-   "texte": "🚨 Le Real Madrid compte 8 des 100 joueurs les plus précieux au monde. \n\nTransfermarkt",
-   "ts": 1798369105.0,
-   "score": 6,
-   "urgent": false,
-   "type": "stat",
-   "sujet": "huit joueurs du real madrid dans le top cent"
+   "type": "match",
+   "sujet": "victoire du real madrid au clasico basket"
   }
  ],
  "compteur": {
