@@ -1,33 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56865
+  "RealMadrid_Fra": 56886
  },
  "sujets_recents": [
-  {
-   "sujet": "declaration raul asencio sur avenir endrick",
-   "ts": 1798338412.818139
-  },
-  {
-   "sujet": "regularite de marc cucurella au real madrid",
-   "ts": 1798363161.307777
-  },
-  {
-   "sujet": "mourinho a fait pression pour marc cucurella",
-   "ts": 1798363161.307777
-  },
-  {
-   "sujet": "progression des chances creees par arda guler",
-   "ts": 1798363161.307777
-  },
-  {
-   "sujet": "asencio reste serein concernant le retard au classement",
-   "ts": 1798363161.307777
-  },
-  {
-   "sujet": "raul asencio considere jose mourinho comme un pere",
-   "ts": 1798363161.307777
-  },
   {
    "sujet": "pret de thiago pitarch autorise par mourinho",
    "ts": 1798388699.557055
@@ -139,211 +115,36 @@
   {
    "sujet": "mbappe meilleur buteur globe soccer coince en embouteillage",
    "ts": 1798509561.181236
+  },
+  {
+   "sujet": "Antonio Rudiger souhaite prolonger au Real Madrid",
+   "ts": 1798536262.908305
+  },
+  {
+   "sujet": "Mbappe et Valverde parmi les plus rapides",
+   "ts": 1798536262.908305
+  },
+  {
+   "sujet": "Plan de retour progressif pour Rodrygo",
+   "ts": 1798536262.908305
+  },
+  {
+   "sujet": "Negociations contrat Rodrygo suspendues par blessure",
+   "ts": 1798536262.908305
+  },
+  {
+   "sujet": "Vinicius Jr record de vitesse en Liga",
+   "ts": 1798536262.908305
+  },
+  {
+   "sujet": "Real Madrid veut prolonger Rodrygo et Militao",
+   "ts": 1798536262.908305
   }
  ],
- "en_attente": [
-  {
-   "cle": "RealMadrid_Fra:56848",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56848,
-   "texte": "🚨 INFO EXCLUSIVE : Cristiano Ronaldo remporte le prix du MEILLEUR JOUEUR DE TOUS LES TEMPS décerné par Globe Soccer. 🐐",
-   "ts": 1798482369.0,
-   "score": 9,
-   "urgent": false,
-   "type": "legende",
-   "sujet": "cristiano ronaldo sacre meilleur joueur de l histoire"
-  },
-  {
-   "cle": "RealMadrid_Fra:56845",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56845,
-   "texte": "🚨 INFO DE DERNIÈRE MINUTE : KYLIAN MBAPPÉ REMPORTE LE PRIX DU MEILLEUR JOUEUR DU MONDE AUX GLOBE SOCCER AWARDS.",
-   "ts": 1798479062.0,
-   "score": 9,
-   "urgent": false,
-   "type": "officiel",
-   "sujet": "kylian mbappe elu meilleur joueur du monde globe"
-  },
-  {
-   "cle": "RealMadrid_Fra:56842",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56842,
-   "texte": "🚨 DERNIÈRE MINUTE : Arda Güler remporte le « Prix Maradona » lors des Globe Soccer Awards pour le MEILLEUR BUT DE 2026.",
-   "ts": 1798478061.0,
-   "score": 8,
-   "urgent": false,
-   "type": "officiel",
-   "sujet": "arda guler remporte le prix maradona globe soccer"
-  },
-  {
-   "cle": "RealMadrid_Fra:56838",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56838,
-   "texte": "🚨 Cristiano Ronaldo : « Que prendrais-je à Mbappé en ce moment ? Sa VITESSE.\n\nQuand j'avais son âge, j'étais très rapide. Si j'avais sa vitesse aujourd'hui, je jouerais encore 10 ans et je marquerais 2 000 buts.",
-   "ts": 1798477150.0,
-   "score": 8,
-   "urgent": false,
-   "type": "legende",
-   "sujet": "cristiano ronaldo encense la vitesse de mbappe"
-  },
-  {
-   "cle": "RealMadrid_Fra:56831",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56831,
-   "texte": "🚨 Cristiano Ronaldo : « Si Kylian Mbappé continue comme ça, il gagnera FACILEMENT le Ballon d'Or.\n\nIl est rapide, il est en forme, il marque. Il le méritait cette année, mais Kane aussi.\n\nQuand Mbappé remportera inévitablement le Ballon d'Or, mon fils sera heureux.",
-   "ts": 1798475403.0,
-   "score": 8,
-   "urgent": false,
-   "type": "legende",
-   "sujet": "cristiano ronaldo voit mbappe remporter le ballon or"
-  },
-  {
-   "cle": "RealMadrid_Fra:56828",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56828,
-   "texte": "🚨 Kylian Mbappé : « Cristiano Ronaldo m'a donné des conseils sur la façon de me comporter au Real Madrid. Il m'a beaucoup aidé. »\n\nPersonne ne connaît mieux le Real Madrid que lui.",
-   "ts": 1798474688.0,
-   "score": 8,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "conseils de cristiano ronaldo a mbappe au real"
-  },
-  {
-   "cle": "RealMadrid_Fra:56820",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56820,
-   "texte": "🚨 DERNIÈRE MINUTE : Arda Güler remporte le but de la saison de La Liga pour son but contre Elche.",
-   "ts": 1798472925.0,
-   "score": 8,
-   "urgent": false,
-   "type": "officiel",
-   "sujet": "arda guler remporte le but de la saison liga"
-  },
-  {
-   "cle": "RealMadrid_Fra:56863",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56863,
-   "texte": "🚨🗣️ Marcos Llorente à propos du profil de joueur le plus difficile à affronter en 1 contre 1 :\n\n« Vinícius Júnior est l'un des joueurs les plus difficiles à arrêter.\n\nParfois, il change de rythme si brusquement qu'il est impossible de le suivre. C'est un joueur exceptionnel.\n\nLe truc, c'est que mes confrontations contre lui se passent généralement bien pour moi, et je ne sais pas pourquoi.",
-   "ts": 1798492875.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "marcos llorente encense vinicius junior en duel"
-  },
-  {
-   "cle": "RealMadrid_Fra:56847",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56847,
-   "texte": "🚨 Cristiano Ronaldo : « Je crois que Kylian Mbappé remportera la LIGUE DES CHAMPIONS AVEC LE REAL MADRID.\n\nJe veux voir Kylian Mbappé gagner le Ballon d'Or et la Ligue des Champions.\n\nJe suis SÛR qu'il y parviendra. »",
-   "ts": 1798479684.0,
-   "score": 7,
-   "urgent": false,
-   "type": "legende",
-   "sujet": "cristiano ronaldo voit mbappe gagner la ligue champions"
-  },
-  {
-   "cle": "RealMadrid_Fra:56844",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56844,
-   "texte": "🚨 Kylian Mbappé : « Je voudrais remercier le Real Madrid, le meilleur club du monde.\n\nLa France, ma famille, mes amis. Je suis très heureux d'être le meilleur attaquant du monde.",
-   "ts": 1798478567.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "declaration de mbappe apres son sacre globe soccer"
-  },
-  {
-   "cle": "RealMadrid_Fra:56837",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56837,
-   "texte": "🚨 Kylian Mbappé : « Que voulez-vous de Cristiano ? Tout (rires).\n\nJe dirais plutôt cette soif de réussite. Chaque jour, une mentalité de gagnant. Personne ne se souvient de ce que vous avez fait, il faut toujours en faire plus. Cet homme en est un exemple.",
-   "ts": 1798476793.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "kylian mbappe exprime son admiration pour cristiano"
-  },
-  {
-   "cle": "RealMadrid_Fra:56835",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56835,
-   "texte": "🚨 Cristiano Ronaldo : « 1000 buts seront PLUS GRANDS que ma première Ligue des champions ou mon premier Ballon d'Or.\n\nJe suis un peu anxieux, mais c'est une bonne chose d'avoir cette pression. Les objectifs viendront, c'est certain, un à la fois, jour après jour.",
-   "ts": 1798476177.0,
-   "score": 7,
-   "urgent": false,
-   "type": "legende",
-   "sujet": "cristiano ronaldo evoque son objectif des mille buts"
-  },
-  {
-   "cle": "RealMadrid_Fra:56826",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56826,
-   "texte": "🚨 Kylian Mbappé : « Le chemin a été long… des posters de Cristiano dans ma chambre jusqu’à aujourd’hui. C’est un plaisir. »",
-   "ts": 1798474578.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "kylian mbappe evoque son parcours depuis ses posters"
-  },
-  {
-   "cle": "RealMadrid_Fra:56825",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56825,
-   "texte": "🚨 Cristiano Ronaldo : « Moi, Messi, notre génération va bientôt prendre sa retraite.\n\nLa prochaine génération a Mbappé, Güler, Lamine... »",
-   "ts": 1798474392.0,
-   "score": 7,
-   "urgent": false,
-   "type": "legende",
-   "sujet": "cristiano ronaldo cite guler et mbappe en releve"
-  },
-  {
-   "cle": "RealMadrid_Fra:56819",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56819,
-   "texte": "🚨 DERNIÈRE MINUTE : Carlos Espi remporte le prix du joueur émergent de La Liga lors des Globe Soccer Awards.",
-   "ts": 1798472709.0,
-   "score": 7,
-   "urgent": false,
-   "type": "officiel",
-   "sujet": "carlos espi nomme joueur emergent de la liga"
-  },
-  {
-   "cle": "RealMadrid_Fra:56818",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56818,
-   "texte": "🚨 INFO DE DERNIÈRE MINUTE : Kylian Mbappé REMPORTE le prix du meilleur buteur au Globe Soccer, mais il n'est pas encore arrivé pour le recevoir - il est COINCÉ dans les embouteillages.",
-   "ts": 1798472540.0,
-   "score": 7,
-   "urgent": false,
-   "type": "officiel",
-   "sujet": "mbappe meilleur buteur globe soccer coince en embouteillage"
-  },
-  {
-   "cle": "RealMadrid_Fra:56856",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56856,
-   "texte": "🚨 DERNIÈRE MINUTE : Arsenal ne fera pas d'offre pour Vinicius Junior pendant le mercato hivernal.\n\nIls n'excluent toutefois pas de tenter de recruter le joueur cet été.\n\nantonmeana",
-   "ts": 1798490380.0,
-   "score": 6,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "arsenal exclut une offre hivernale pour vinicius"
-  },
-  {
-   "cle": "RealMadrid_Fra:56821",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56821,
-   "texte": "🚨 Arda Güler à propos de son but contre Elche : « Je savais que je pouvais marquer de loin, alors j'ai continué à essayer jusqu'à ce que ça arrive. »",
-   "ts": 1798473726.0,
-   "score": 6,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "arda guler revient sur son but contre elche"
-  }
- ],
+ "en_attente": [],
  "compteur": {
-  "jour": "2026-12-28",
-  "nb": 0
+  "jour": "2026-12-29",
+  "nb": 6
  },
- "dernier_creneau": "2026-12-27T18:32:00-04:00"
+ "dernier_creneau": "2026-12-29T08:40:00-04:00"
 }
