@@ -1,45 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56886
+  "RealMadrid_Fra": 56912
  },
  "sujets_recents": [
-  {
-   "sujet": "pret de thiago pitarch autorise par mourinho",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "real madrid troisieme meilleure defense europeenne",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "aucune crise interne au real madrid cette saison",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "carlos espi decisif dans les fins de match",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "bilan compare du real madrid a ce stade",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "mikel arteta souligne la force du real madrid",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "huit joueurs du real madrid dans le top cent",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "jude bellingham domine les duels en liga",
-   "ts": 1798388699.557055
-  },
-  {
-   "sujet": "jj gabriel premier renfort hivernal du real",
-   "ts": 1798388699.557055
-  },
   {
    "sujet": "victoire du real madrid au clasico basket",
    "ts": 1798418762.623301
@@ -139,12 +103,74 @@
   {
    "sujet": "Real Madrid veut prolonger Rodrygo et Militao",
    "ts": 1798536262.908305
+  },
+  {
+   "sujet": "rooney impressionne par bellingham jeune",
+   "ts": 1798565357.921577
+  },
+  {
+   "sujet": "naples interesse par franco mastantuono",
+   "ts": 1798565357.921577
+  },
+  {
+   "sujet": "rudiger gueri de ses problemes genou",
+   "ts": 1798565357.921577
+  },
+  {
+   "sujet": "xavi mocholi quitte le real madrid",
+   "ts": 1798565357.921577
+  },
+  {
+   "sujet": "statistique temps de jeu eder militao",
+   "ts": 1798565357.921577
+  },
+  {
+   "sujet": "thiago pitarch rejoint racing en pret",
+   "ts": 1798565357.921577
+  },
+  {
+   "sujet": "rudiger accepte son role de remplacant",
+   "ts": 1798565357.921577
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56906",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56906,
+   "texte": "🗣️🔙 Wayne Rooney : « J’ai joué contre Jude Bellingham quand il avait 16 ans.\n\nIl m'a repéré. J'étais impressionnée qu'il s'approche autant, qu'il me donne des coups de pied. On pourrait penser qu'un jeune de 16 ans se serait excusé, mais il est juste parti.\n\nÀ partir de ce moment-là, j'ai pensé qu'il avait une réelle chance de devenir un joueur de haut niveau.",
+   "ts": 1798555962.0,
+   "score": 6,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "rooney impressionne par bellingham jeune"
+  },
+  {
+   "cle": "RealMadrid_Fra:56893",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56893,
+   "texte": "🚨 DERNIÈRE MINUTE : Xavi Mocholí, coordinateur national du recrutement du Real Madrid, quitte le club pour rejoindre le Valencia.\n\nIl a recruté des joueurs tels que Víctor Muñoz et Thiago Pitarch à Madrid et a précédemment travaillé au FC Barcelone, où il a recruté Fermín López et Gavi.\n\nmarca",
+   "ts": 1798539524.0,
+   "score": 6,
+   "urgent": false,
+   "type": "autre",
+   "sujet": "xavi mocholi quitte le real madrid"
+  },
+  {
+   "cle": "RealMadrid_Fra:56887",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56887,
+   "texte": "🚨 NOUVEAU : Antonio Rüdiger a accepté son rôle de 3ème défenseur central de l'équipe sans se plaindre.\n\nSans lui, le club serait contraint de se tourner vers le marché des transferts, d'autant plus que Raul Asencio ne fait pas partie du projet et que la situation d'Eder Militão est incertaine.\n\ndiarioas",
+   "ts": 1798536434.0,
+   "score": 6,
+   "urgent": false,
+   "type": "avis",
+   "sujet": "rudiger accepte son role de remplacant"
+  }
+ ],
  "compteur": {
   "jour": "2026-12-29",
-  "nb": 6
+  "nb": 10
  },
- "dernier_creneau": "2026-12-29T08:40:00-04:00"
+ "dernier_creneau": "2026-12-29T15:47:00-04:00"
 }
