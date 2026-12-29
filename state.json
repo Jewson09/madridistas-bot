@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56912
+  "RealMadrid_Fra": 56916
  },
  "sujets_recents": [
   {
@@ -131,9 +131,39 @@
   {
    "sujet": "rudiger accepte son role de remplacant",
    "ts": 1798565357.921577
+  },
+  {
+   "sujet": "courtois nomme ronaldo ramos modric et ancelotti",
+   "ts": 1798575971.132355
+  },
+  {
+   "sujet": "ibrahima konate evoque le real madrid comme reve",
+   "ts": 1798575971.132355
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56914",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56914,
+   "texte": "🚨 Thibaut Courtois :\n\n« Le meilleur attaquant de tous les temps ? CRISTIANO. »\nLe meilleur défenseur de tous les temps ? Terry ou Ramos.\nLe meilleur milieu de terrain de tous les temps ? MODRIĆ.\nLe meilleur gardien de but de tous les temps ? Petr Čech\nLe meilleur manager de tous les temps ? ANCELOTTI.\nLes meilleurs supporters de tous les temps ? Le Real Madrid.\nLe meilleur stade de tous les temps ? Le Bernabéu.\nLe meilleur club de tous les temps ? Le Real Madrid.\n\njoliesharpe_",
+   "ts": 1798569153.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "courtois nomme ronaldo ramos modric et ancelotti"
+  },
+  {
+   "cle": "RealMadrid_Fra:56913",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56913,
+   "texte": "🚨 Ibrahima Konaté : « Le Real Madrid est un RÊVE pour beaucoup de gens dans ce monde, beaucoup d'enfants et j'ai réussi à le réaliser pour moi-même.\n\nJe suis très content, mais je sais que les exigences sont très élevées et que les attentes le sont tout autant.\n\nJe m’entraîne très dur pour aider l’équipe à gagner des trophées et pour être le meilleur moi aussi. \n\nBBCSport",
+   "ts": 1798565448.0,
+   "score": 6,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "ibrahima konate evoque le real madrid comme reve"
+  },
   {
    "cle": "RealMadrid_Fra:56906",
    "source": "RealMadrid_Fra",
@@ -144,28 +174,6 @@
    "urgent": false,
    "type": "declaration",
    "sujet": "rooney impressionne par bellingham jeune"
-  },
-  {
-   "cle": "RealMadrid_Fra:56893",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56893,
-   "texte": "🚨 DERNIÈRE MINUTE : Xavi Mocholí, coordinateur national du recrutement du Real Madrid, quitte le club pour rejoindre le Valencia.\n\nIl a recruté des joueurs tels que Víctor Muñoz et Thiago Pitarch à Madrid et a précédemment travaillé au FC Barcelone, où il a recruté Fermín López et Gavi.\n\nmarca",
-   "ts": 1798539524.0,
-   "score": 6,
-   "urgent": false,
-   "type": "autre",
-   "sujet": "xavi mocholi quitte le real madrid"
-  },
-  {
-   "cle": "RealMadrid_Fra:56887",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56887,
-   "texte": "🚨 NOUVEAU : Antonio Rüdiger a accepté son rôle de 3ème défenseur central de l'équipe sans se plaindre.\n\nSans lui, le club serait contraint de se tourner vers le marché des transferts, d'autant plus que Raul Asencio ne fait pas partie du projet et que la situation d'Eder Militão est incertaine.\n\ndiarioas",
-   "ts": 1798536434.0,
-   "score": 6,
-   "urgent": false,
-   "type": "avis",
-   "sujet": "rudiger accepte son role de remplacant"
   }
  ],
  "compteur": {
