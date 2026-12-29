@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56917
+  "RealMadrid_Fra": 56919
  },
  "sujets_recents": [
   {
@@ -139,9 +139,24 @@
   {
    "sujet": "ibrahima konate evoque le real madrid comme reve",
    "ts": 1798575971.132355
+  },
+  {
+   "sujet": "lothar matthaus voit le real gagner la ldc",
+   "ts": 1798581034.030356
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56918",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56918,
+   "texte": "🗣️ Lothar Matthäus : « Ma prédiction est que le Real Madrid remportera la Ligue des champions cette saison. »",
+   "ts": 1798580958.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "lothar matthaus voit le real gagner la ldc"
+  },
   {
    "cle": "RealMadrid_Fra:56914",
    "source": "RealMadrid_Fra",
