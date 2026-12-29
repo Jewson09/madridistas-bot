@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56919
+  "RealMadrid_Fra": 56920
  },
  "sujets_recents": [
   {
@@ -143,9 +143,24 @@
   {
    "sujet": "lothar matthaus voit le real gagner la ldc",
    "ts": 1798581034.030356
+  },
+  {
+   "sujet": "real madrid interesse par michael olise",
+   "ts": 1798581645.637294
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56920",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56920,
+   "texte": "🚨💣 CONFIRMÉ : Si Michael Olise ne prolonge pas avec le Bayern avant l’été, LE REAL MADRID SERA LÀ À 100 %.\n\nFlorentino Pérez ADORE Olise et le considère comme un GALÁCTICO.\n\nLA PARTIE VIENT DE COMMENCER. \n\nFabrizioRomano",
+   "ts": 1798581479.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "real madrid interesse par michael olise"
+  },
   {
    "cle": "RealMadrid_Fra:56918",
    "source": "RealMadrid_Fra",
