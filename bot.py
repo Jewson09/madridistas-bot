@@ -67,7 +67,7 @@ def nettoyer(texte):
 _client_ia = None
 
 
-def ia(prompt, json_attendu=True, temperature=0.4):
+def ia(prompt, json_attendu=True, temperature=0.4, image=None):
     global _client_ia
     if _client_ia is None:
         _client_ia = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -79,7 +79,8 @@ def ia(prompt, json_attendu=True, temperature=0.4):
     for tour in range(3):
         for modele in config.MODELES_GEMINI:
             try:
-                rep = _client_ia.models.generate_content(model=modele, contents=prompt, config=cfg)
+                contenu = [types.Part.from_bytes(data=image, mime_type="image/jpeg"), prompt] if image else prompt
+                rep = _client_ia.models.generate_content(model=modele, contents=contenu, config=cfg)
                 texte = (rep.text or "").strip()
                 return json.loads(texte) if json_attendu else texte
             except Exception as e:  # surcharge, quota, JSON cassé... -> on passe tout de suite au modèle suivant
@@ -106,7 +107,8 @@ NOTE de 0 à 10 :
 - 5-6 : info secondaire, débat de fans intéressant (à transformer en avis)
 - 0-4 : pub, hors sujet, réaction vide (« GOAT », « incroyable »), info déjà connue, photo sans info
 URGENT = true seulement pour : transfert ou prolongation officiel, blessure, annonce officielle, info énorme qui ne peut pas attendre.
-TYPE : officiel | transfert | blessure | match | stat | declaration | legende | rumeur | avis | autre
+TYPE : officiel | transfert | blessure | match | stat | declaration | legende | rumeur | avis | etat_esprit | autre
+(etat_esprit = photo de légendes, moment symbolique, record ou déclaration inspirante qui se prête à un post sur la mentalité)
 SUJET : 4 à 8 mots en français qui résument le fait (ex : « valverde meilleur joueur décembre »).
 DOUBLON = true si le même fait est déjà dans la liste des sujets déjà traités, ou dans un autre post de ce lot
 (dans ce cas garde doublon=false pour UN SEUL des posts identiques : le plus complet).
@@ -123,15 +125,20 @@ Réponds UNIQUEMENT en JSON : une liste d'objets
     return ia(prompt, json_attendu=True, temperature=0.2)
 
 
-def rediger(info):
+def rediger(info, image=None):
+    question = "Tu PEUX finir par une courte question, seulement si c'est un vrai débat." \
+        if info["type"] in ("avis", "declaration", "rumeur") and random.random() < 0.25 \
+        else "Ne termine PAS par une question."
     prompt = f"""{STYLE}
 
 Type de l'info : {info['type']}{' (URGENTE)' if info['urgent'] else ''}
+Consigne pour ce post : {question}
 Texte source (peut être en russe, à traduire) :
 \"\"\"{info['texte'][:2000]}\"\"\"
 
+{"L'image qui accompagnera le post est jointe : regarde-la (texte écrit dessus, contexte, histoire) avant d'écrire." if image else ""}
 Écris le post final, prêt à publier. Réponds uniquement avec le texte du post."""
-    texte = ia(prompt, json_attendu=False, temperature=0.8)
+    texte = ia(prompt, json_attendu=False, temperature=0.8, image=image)
     texte = texte.replace("**", "").strip().strip("`")
     if texte.lower().startswith("html"):
         texte = texte[4:].strip()
@@ -177,6 +184,17 @@ async def recuperer_medias(client, source, msg_id):
         elif m.video and (m.file.size or 0) < 40_000_000:
             medias.append(m.video)
     return medias[:4]
+
+
+async def premiere_photo(client, info):
+    """Télécharge la première photo du post source (pour que Gemini la voie)."""
+    try:
+        msg = await client.get_messages(info["source"], ids=info["msg_id"])
+        if msg and msg.photo:
+            return await client.download_media(msg.photo, file=bytes)
+    except Exception as e:
+        print(f"[photo] {e}")
+    return None
 
 
 async def publier(client, info, texte, quand):
@@ -257,7 +275,7 @@ async def main():
         for info in a_publier_tout_de_suite:
             if etat["compteur"]["nb"] >= config.MAX_POSTS_JOUR + 2:  # petite marge pour l'énorme
                 break
-            texte = rediger(info)
+            texte = rediger(info, await premiere_photo(client, info))
             await publier(client, info, texte, None)
             etat["compteur"]["nb"] += 1
             print(f"URGENT publié : {info['sujet']}")
@@ -270,7 +288,7 @@ async def main():
             if quand > horizon or quand.date() != now.date():
                 break
             info = etat["en_attente"].pop(0)
-            texte = rediger(info)
+            texte = rediger(info, await premiere_photo(client, info))
             await publier(client, info, texte, quand)
             etat["dernier_creneau"] = quand.isoformat()
             etat["compteur"]["nb"] += 1
