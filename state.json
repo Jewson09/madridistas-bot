@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56944
+  "RealMadrid_Fra": 56945
  },
  "sujets_recents": [
   {
@@ -167,9 +167,24 @@
   {
    "sujet": "ronaldo et roberto carlos rachetent inter limeira",
    "ts": 1798620038.996798
+  },
+  {
+   "sujet": "mbappe et guler totalisent 49 actions decisives",
+   "ts": 1798621832.234431
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56945",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56945,
+   "texte": "🚨 STATISTIQUE : Mbappé et Arda Güler totalisent 49 buts/passes décisives cette saison. 🔥\n\nmadridstats_",
+   "ts": 1798621356.0,
+   "score": 7,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "mbappe et guler totalisent 49 actions decisives"
+  },
   {
    "cle": "RealMadrid_Fra:56939",
    "source": "RealMadrid_Fra",
