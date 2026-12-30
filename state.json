@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56947
+  "RealMadrid_Fra": 56949
  },
  "sujets_recents": [
   {
@@ -171,6 +171,10 @@
   {
    "sujet": "mbappe et guler totalisent 49 actions decisives",
    "ts": 1798621832.234431
+  },
+  {
+   "sujet": "Endrick souhaite quitter le Real Madrid",
+   "ts": 1798624224.067676
   }
  ],
  "en_attente": [
@@ -188,7 +192,7 @@
  ],
  "compteur": {
   "jour": "2026-12-30",
-  "nb": 8
+  "nb": 9
  },
  "dernier_creneau": "2026-12-30T09:32:00-04:00"
 }
