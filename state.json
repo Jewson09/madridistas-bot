@@ -171,17 +171,6 @@
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56943",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56943,
-   "texte": "🚨 OFFICIEL : Ronaldo et Roberto Carlos sont désormais copropriétaires du club brésilien de l'Inter de Limeira.\n\nInvestissement de 76 millions d’euros prévu au cours de la prochaine décennie. \n\ndiarioas",
-   "ts": 1798619968.0,
-   "score": 7,
-   "urgent": false,
-   "type": "legende",
-   "sujet": "ronaldo et roberto carlos rachetent inter limeira"
-  },
-  {
    "cle": "RealMadrid_Fra:56939",
    "source": "RealMadrid_Fra",
    "msg_id": 56939,
@@ -195,7 +184,7 @@
  ],
  "compteur": {
   "jour": "2026-12-30",
-  "nb": 6
+  "nb": 7
  },
- "dernier_creneau": "2026-12-30T07:50:00-04:00"
+ "dernier_creneau": "2026-12-30T08:42:00-04:00"
 }
