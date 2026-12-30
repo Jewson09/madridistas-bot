@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56938
+  "RealMadrid_Fra": 56942
  },
  "sujets_recents": [
   {
@@ -155,12 +155,32 @@
   {
    "sujet": "pas de depart en janvier pour vinicius junior",
    "ts": 1798615244.806521
+  },
+  {
+   "sujet": "kylian mbappe evoque cristiano ronaldo et le sommet",
+   "ts": 1798619445.178741
+  },
+  {
+   "sujet": "trent alexander arnold replace au milieu terrain",
+   "ts": 1798619445.178741
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56939",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56939,
+   "texte": "🚨💣 INFO DE DERNIÈRE MINUTE : Trent est désormais considéré comme un MILIEU DE TERRAIN au Real Madrid.\n\nJosé Mourinho est convaincu de son talent au milieu de terrain, et c'est pourquoi il a laissé partir Thiago Pitarch. \n\ndiarioas",
+   "ts": 1798618914.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "trent alexander arnold replace au milieu terrain"
+  }
+ ],
  "compteur": {
   "jour": "2026-12-30",
-  "nb": 5
+  "nb": 6
  },
- "dernier_creneau": "2026-12-30T07:17:00-04:00"
+ "dernier_creneau": "2026-12-30T07:50:00-04:00"
 }
