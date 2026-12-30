@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56986
+  "RealMadrid_Fra": 56988
  },
  "sujets_recents": [
   {
@@ -211,6 +211,10 @@
   {
    "sujet": "retour imminent de rodrygo dans le groupe",
    "ts": 1798656024.865283
+  },
+  {
+   "sujet": "Endrick souhaite rejoindre l AC Milan",
+   "ts": 1798658450.304168
   }
  ],
  "en_attente": [
@@ -224,6 +228,17 @@
    "urgent": false,
    "type": "rumeur",
    "sujet": "Endrick inquiet pour son temps de jeu"
+  },
+  {
+   "cle": "RealMadrid_Fra:56987",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56987,
+   "texte": "🚨 DERNIÈRE MINUTE : Manchester United ne s'est jamais renseigné sur Endrick.\n\nIls recherchent un profil différent. Le joueur souhaite rejoindre l'AC Milan.\n\nFabrizioRomano",
+   "ts": 1798658092.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "Endrick souhaite rejoindre l AC Milan"
   },
   {
    "cle": "RealMadrid_Fra:56986",
