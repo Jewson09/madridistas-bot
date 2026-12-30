@@ -145,19 +145,7 @@
    "ts": 1798581645.637294
   }
  ],
- "en_attente": [
-  {
-   "cle": "RealMadrid_Fra:56914",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56914,
-   "texte": "🚨 Thibaut Courtois :\n\n« Le meilleur attaquant de tous les temps ? CRISTIANO. »\nLe meilleur défenseur de tous les temps ? Terry ou Ramos.\nLe meilleur milieu de terrain de tous les temps ? MODRIĆ.\nLe meilleur gardien de but de tous les temps ? Petr Čech\nLe meilleur manager de tous les temps ? ANCELOTTI.\nLes meilleurs supporters de tous les temps ? Le Real Madrid.\nLe meilleur stade de tous les temps ? Le Bernabéu.\nLe meilleur club de tous les temps ? Le Real Madrid.\n\njoliesharpe_",
-   "ts": 1798569153.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "courtois nomme ronaldo ramos modric et ancelotti"
-  }
- ],
+ "en_attente": [],
  "compteur": {
   "jour": "2026-12-30",
   "nb": 2
