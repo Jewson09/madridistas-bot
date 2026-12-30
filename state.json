@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56957
+  "RealMadrid_Fra": 56959
  },
  "sujets_recents": [
   {
@@ -179,9 +179,25 @@
   {
    "sujet": "communique officiel deces de diogenes vinicius",
    "ts": 1798638024.512492
+  },
+  {
+   "sujet": "jude bellingham considere comme leader du vestiaire",
+   "ts": 1798648232.631389
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:56958",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56958,
+   "texte": "🚨 RÉVÉLÉ : Jude Bellingham est considéré comme LE LEADER du vestiaire du Real Madrid. ©️\n\nLes joueurs le perçoivent comme le coéquipier capable de fédérer toute l'équipe dans les moments difficiles. 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\njfelixdiaz",
+   "ts": 1798647797.0,
+   "score": 7,
+   "urgent": false,
+   "type": "etat_esprit",
+   "sujet": "jude bellingham considere comme leader du vestiaire"
+  }
+ ],
  "compteur": {
   "jour": "2026-12-30",
   "nb": 11
