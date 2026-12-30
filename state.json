@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56985
+  "RealMadrid_Fra": 56986
  },
  "sujets_recents": [
   {
@@ -207,6 +207,10 @@
   {
    "sujet": "nico paz a refuse mourinho pour come",
    "ts": 1798653638.750227
+  },
+  {
+   "sujet": "retour imminent de rodrygo dans le groupe",
+   "ts": 1798656024.865283
   }
  ],
  "en_attente": [
@@ -220,6 +224,17 @@
    "urgent": false,
    "type": "rumeur",
    "sujet": "Endrick inquiet pour son temps de jeu"
+  },
+  {
+   "cle": "RealMadrid_Fra:56986",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56986,
+   "texte": "🚨💣 DERNIÈRE MINUTE : Rodrygo pourrait être convoqué TRÈS BIENTÔT.\n\nDERNIÈRE LIGNE DROITE. \n\ndiarioas",
+   "ts": 1798655559.0,
+   "score": 7,
+   "urgent": false,
+   "type": "blessure",
+   "sujet": "retour imminent de rodrygo dans le groupe"
   },
   {
    "cle": "RealMadrid_Fra:56979",
