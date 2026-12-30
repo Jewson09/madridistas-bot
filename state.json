@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56959
+  "RealMadrid_Fra": 56963
  },
  "sujets_recents": [
   {
@@ -183,6 +183,14 @@
   {
    "sujet": "jude bellingham considere comme leader du vestiaire",
    "ts": 1798648232.631389
+  },
+  {
+   "sujet": "calvert lewin designe bellingham meilleur coequipier",
+   "ts": 1798649448.330787
+  },
+  {
+   "sujet": "calvert lewin designe rudiger adversaire plus coriace",
+   "ts": 1798649448.330787
   }
  ],
  "en_attente": [
@@ -196,6 +204,28 @@
    "urgent": false,
    "type": "etat_esprit",
    "sujet": "jude bellingham considere comme leader du vestiaire"
+  },
+  {
+   "cle": "RealMadrid_Fra:56962",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56962,
+   "texte": "🚨 Dominic Calvert-Lewin : « Le meilleur joueur avec lequel j'ai joué ?\n\nJUDE BELLINGHAM.”🔥\n\n [JDSports]",
+   "ts": 1798649259.0,
+   "score": 6,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "calvert lewin designe bellingham meilleur coequipier"
+  },
+  {
+   "cle": "RealMadrid_Fra:56960",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56960,
+   "texte": "🚨 Dominic Calvert-Lewin : « L’adversaire le plus coriace ? ANTONIO RÜDIGER.\n\nIl est très agressif. \n\n[JDSports]",
+   "ts": 1798648893.0,
+   "score": 6,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "calvert lewin designe rudiger adversaire plus coriace"
   }
  ],
  "compteur": {
