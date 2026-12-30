@@ -147,28 +147,6 @@
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56920",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56920,
-   "texte": "🚨💣 CONFIRMÉ : Si Michael Olise ne prolonge pas avec le Bayern avant l’été, LE REAL MADRID SERA LÀ À 100 %.\n\nFlorentino Pérez ADORE Olise et le considère comme un GALÁCTICO.\n\nLA PARTIE VIENT DE COMMENCER. \n\nFabrizioRomano",
-   "ts": 1798581479.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "real madrid interesse par michael olise"
-  },
-  {
-   "cle": "RealMadrid_Fra:56918",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56918,
-   "texte": "🗣️ Lothar Matthäus : « Ma prédiction est que le Real Madrid remportera la Ligue des champions cette saison. »",
-   "ts": 1798580958.0,
-   "score": 7,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "lothar matthaus voit le real gagner la ldc"
-  },
-  {
    "cle": "RealMadrid_Fra:56914",
    "source": "RealMadrid_Fra",
    "msg_id": 56914,
@@ -181,8 +159,8 @@
   }
  ],
  "compteur": {
-  "jour": "2026-12-29",
-  "nb": 10
+  "jour": "2026-12-30",
+  "nb": 2
  },
- "dernier_creneau": "2026-12-29T15:47:00-04:00"
+ "dernier_creneau": "2026-12-30T03:54:00-04:00"
 }
