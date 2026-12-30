@@ -175,17 +175,6 @@
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:56945",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56945,
-   "texte": "🚨 STATISTIQUE : Mbappé et Arda Güler totalisent 49 buts/passes décisives cette saison. 🔥\n\nmadridstats_",
-   "ts": 1798621356.0,
-   "score": 7,
-   "urgent": false,
-   "type": "stat",
-   "sujet": "mbappe et guler totalisent 49 actions decisives"
-  },
-  {
    "cle": "RealMadrid_Fra:56939",
    "source": "RealMadrid_Fra",
    "msg_id": 56939,
@@ -199,7 +188,7 @@
  ],
  "compteur": {
   "jour": "2026-12-30",
-  "nb": 7
+  "nb": 8
  },
- "dernier_creneau": "2026-12-30T08:42:00-04:00"
+ "dernier_creneau": "2026-12-30T09:32:00-04:00"
 }
