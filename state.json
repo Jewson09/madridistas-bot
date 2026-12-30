@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56977
+  "RealMadrid_Fra": 56980
  },
  "sujets_recents": [
   {
@@ -203,6 +203,10 @@
   {
    "sujet": "real madrid refuse manchester united pour rudiger militao",
    "ts": 1798651230.7311
+  },
+  {
+   "sujet": "nico paz a refuse mourinho pour come",
+   "ts": 1798653638.750227
   }
  ],
  "en_attente": [
@@ -216,6 +220,17 @@
    "urgent": false,
    "type": "rumeur",
    "sujet": "Endrick inquiet pour son temps de jeu"
+  },
+  {
+   "cle": "RealMadrid_Fra:56979",
+   "source": "RealMadrid_Fra",
+   "msg_id": 56979,
+   "texte": "🚨 RÉVÉLÉ : José Mourinho et Nico Paz ont eu une CONVERSATION DIRECTE l'été dernier.\n\nAu cours de la conversation, Nico a remercié Mourinho pour son intérêt, mais l'a informé qu'il souhaitait rester à Côme car il joue tous les matchs, il est le leader de l'équipe et ils disputent la Ligue des champions, contrairement au Real Madrid où l'effectif est en rotation.\n\nJosé Mourinho a été CHOQUÉ en apprenant cela, car les joueurs disent très rarement non au Real Madrid.\n\nNico souhaitait réévaluer la situation en 2027. \n\nFabrizioRomano & PeterCrouchPod",
+   "ts": 1798653501.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "nico paz a refuse mourinho pour come"
   },
   {
    "cle": "RealMadrid_Fra:56970",
