@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 56999
+  "RealMadrid_Fra": 57000
  },
  "sujets_recents": [
   {
@@ -215,9 +215,24 @@
   {
    "sujet": "Endrick souhaite rejoindre l AC Milan",
    "ts": 1798658450.304168
+  },
+  {
+   "sujet": "Programmation du prochain match contre Getafe",
+   "ts": 1798666231.556281
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57000",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57000,
+   "texte": "▶️ PROCHAIN MATCH\n🆚 Getafe \n🗓️ 03/01 | 16:15",
+   "ts": 1798666147.0,
+   "score": 8,
+   "urgent": false,
+   "type": "match",
+   "sujet": "Programmation du prochain match contre Getafe"
+  },
   {
    "cle": "RealMadrid_Fra:56964",
    "source": "RealMadrid_Fra",
