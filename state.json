@@ -151,17 +151,6 @@
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:57000",
-   "source": "RealMadrid_Fra",
-   "msg_id": 57000,
-   "texte": "▶️ PROCHAIN MATCH\n🆚 Getafe \n🗓️ 03/01 | 16:15",
-   "ts": 1798666147.0,
-   "score": 8,
-   "urgent": false,
-   "type": "match",
-   "sujet": "Programmation du prochain match contre Getafe"
-  },
-  {
    "cle": "RealMadrid_Fra:56987",
    "source": "RealMadrid_Fra",
    "msg_id": 56987,
@@ -182,22 +171,11 @@
    "urgent": false,
    "type": "blessure",
    "sujet": "retour imminent de rodrygo dans le groupe"
-  },
-  {
-   "cle": "RealMadrid_Fra:56979",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56979,
-   "texte": "🚨 RÉVÉLÉ : José Mourinho et Nico Paz ont eu une CONVERSATION DIRECTE l'été dernier.\n\nAu cours de la conversation, Nico a remercié Mourinho pour son intérêt, mais l'a informé qu'il souhaitait rester à Côme car il joue tous les matchs, il est le leader de l'équipe et ils disputent la Ligue des champions, contrairement au Real Madrid où l'effectif est en rotation.\n\nJosé Mourinho a été CHOQUÉ en apprenant cela, car les joueurs disent très rarement non au Real Madrid.\n\nNico souhaitait réévaluer la situation en 2027. \n\nFabrizioRomano & PeterCrouchPod",
-   "ts": 1798653501.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "nico paz a refuse mourinho pour come"
   }
  ],
  "compteur": {
-  "jour": "2026-12-30",
-  "nb": 11
+  "jour": "2026-12-31",
+  "nb": 1
  },
- "dernier_creneau": "2026-12-30T10:10:00-04:00"
+ "dernier_creneau": "2026-12-31T03:30:00-04:00"
 }
