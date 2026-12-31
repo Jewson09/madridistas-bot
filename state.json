@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57038
+  "RealMadrid_Fra": 57039
  },
  "sujets_recents": [
   {
@@ -155,12 +155,16 @@
   {
    "sujet": "dean huijsen quasiment forfait contre getafe",
    "ts": 1798728631.793371
+  },
+  {
+   "sujet": "real madrid officialise l arrivee de jj gabriel",
+   "ts": 1798729231.902924
   }
  ],
  "en_attente": [],
  "compteur": {
   "jour": "2026-12-31",
-  "nb": 10
+  "nb": 11
  },
  "dernier_creneau": "2026-12-31T12:48:00-04:00"
 }
