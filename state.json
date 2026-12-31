@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57046
+  "RealMadrid_Fra": 57048
  },
  "sujets_recents": [
   {
@@ -167,6 +167,10 @@
   {
    "sujet": "Real Madrid interesse par Luka Vuskovic",
    "ts": 1798735825.061461
+  },
+  {
+   "sujet": "Real Madrid officialise l arrivee de JJ Gabriel",
+   "ts": 1798737025.467364
   }
  ],
  "en_attente": [
@@ -195,7 +199,7 @@
  ],
  "compteur": {
   "jour": "2026-12-31",
-  "nb": 11
+  "nb": 12
  },
  "dernier_creneau": "2026-12-31T12:48:00-04:00"
 }
