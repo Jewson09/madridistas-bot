@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57041
+  "RealMadrid_Fra": 57042
  },
  "sujets_recents": [
   {
@@ -159,9 +159,25 @@
   {
    "sujet": "real madrid officialise l arrivee de jj gabriel",
    "ts": 1798729231.902924
+  },
+  {
+   "sujet": "les matchs manques par thibaut courtois",
+   "ts": 1798731638.874371
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57042",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57042,
+   "texte": "🚨 Les matchs que Thibaut Courtois devrait manquer :\n\n• Getafe\n• CE Europa\n• Levante\n• Málaga\n• LASK.",
+   "ts": 1798731474.0,
+   "score": 7,
+   "urgent": false,
+   "type": "blessure",
+   "sujet": "les matchs manques par thibaut courtois"
+  }
+ ],
  "compteur": {
   "jour": "2026-12-31",
   "nb": 11
