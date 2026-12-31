@@ -149,33 +149,10 @@
    "ts": 1798666231.556281
   }
  ],
- "en_attente": [
-  {
-   "cle": "RealMadrid_Fra:56987",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56987,
-   "texte": "🚨 DERNIÈRE MINUTE : Manchester United ne s'est jamais renseigné sur Endrick.\n\nIls recherchent un profil différent. Le joueur souhaite rejoindre l'AC Milan.\n\nFabrizioRomano",
-   "ts": 1798658092.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "Endrick souhaite rejoindre l AC Milan"
-  },
-  {
-   "cle": "RealMadrid_Fra:56986",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56986,
-   "texte": "🚨💣 DERNIÈRE MINUTE : Rodrygo pourrait être convoqué TRÈS BIENTÔT.\n\nDERNIÈRE LIGNE DROITE. \n\ndiarioas",
-   "ts": 1798655559.0,
-   "score": 7,
-   "urgent": false,
-   "type": "blessure",
-   "sujet": "retour imminent de rodrygo dans le groupe"
-  }
- ],
+ "en_attente": [],
  "compteur": {
   "jour": "2026-12-31",
-  "nb": 1
+  "nb": 2
  },
- "dernier_creneau": "2026-12-31T03:30:00-04:00"
+ "dernier_creneau": "2026-12-31T04:01:00-04:00"
 }
