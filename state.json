@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57044
+  "RealMadrid_Fra": 57046
  },
  "sujets_recents": [
   {
@@ -163,9 +163,24 @@
   {
    "sujet": "les matchs manques par thibaut courtois",
    "ts": 1798731638.874371
+  },
+  {
+   "sujet": "Real Madrid interesse par Luka Vuskovic",
+   "ts": 1798735825.061461
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57045",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57045,
+   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid AIME VRAIMENT Luka Vušković.\n\nCependant, ils estiment que son recrutement serait TRÈS compliqué. 🇭🇷\n\njfelixdiaz",
+   "ts": 1798735699.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "Real Madrid interesse par Luka Vuskovic"
+  },
   {
    "cle": "RealMadrid_Fra:57042",
    "source": "RealMadrid_Fra",
