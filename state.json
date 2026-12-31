@@ -226,28 +226,6 @@
    "urgent": false,
    "type": "rumeur",
    "sujet": "real madrid refuse manchester united pour rudiger militao"
-  },
-  {
-   "cle": "RealMadrid_Fra:56962",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56962,
-   "texte": "🚨 Dominic Calvert-Lewin : « Le meilleur joueur avec lequel j'ai joué ?\n\nJUDE BELLINGHAM.”🔥\n\n [JDSports]",
-   "ts": 1798649259.0,
-   "score": 6,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "calvert lewin designe bellingham meilleur coequipier"
-  },
-  {
-   "cle": "RealMadrid_Fra:56960",
-   "source": "RealMadrid_Fra",
-   "msg_id": 56960,
-   "texte": "🚨 Dominic Calvert-Lewin : « L’adversaire le plus coriace ? ANTONIO RÜDIGER.\n\nIl est très agressif. \n\n[JDSports]",
-   "ts": 1798648893.0,
-   "score": 6,
-   "urgent": false,
-   "type": "declaration",
-   "sujet": "calvert lewin designe rudiger adversaire plus coriace"
   }
  ],
  "compteur": {
