@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57036
+  "RealMadrid_Fra": 57038
  },
  "sujets_recents": [
   {
@@ -151,12 +151,16 @@
   {
    "sujet": "jude bellingham souhaite des titres pour 2027",
    "ts": 1798725025.302058
+  },
+  {
+   "sujet": "dean huijsen quasiment forfait contre getafe",
+   "ts": 1798728631.793371
   }
  ],
  "en_attente": [],
  "compteur": {
   "jour": "2026-12-31",
-  "nb": 9
+  "nb": 10
  },
- "dernier_creneau": "2026-12-31T11:56:00-04:00"
+ "dernier_creneau": "2026-12-31T12:48:00-04:00"
 }
