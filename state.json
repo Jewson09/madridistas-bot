@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57012
+  "RealMadrid_Fra": 57015
  },
  "sujets_recents": [
   {
@@ -131,12 +131,20 @@
   {
    "sujet": "Thibaut Courtois blesse a l entrainement",
    "ts": 1798712426.352254
+  },
+  {
+   "sujet": "rodrygo s exprime sur son retour",
+   "ts": 1798714836.077009
+  },
+  {
+   "sujet": "endrick trent et huijsen absents entrainement",
+   "ts": 1798714836.077009
   }
  ],
  "en_attente": [],
  "compteur": {
   "jour": "2026-12-31",
-  "nb": 4
+  "nb": 6
  },
- "dernier_creneau": "2026-12-31T05:03:00-04:00"
+ "dernier_creneau": "2026-12-31T08:56:00-04:00"
 }
