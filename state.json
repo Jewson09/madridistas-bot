@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57065
+  "RealMadrid_Fra": 57067
  },
  "sujets_recents": [
   {
@@ -163,9 +163,24 @@
   {
    "sujet": "Real Madrid envisage recrutement hivernal suite blessure Endrick",
    "ts": 1798744827.081481
+  },
+  {
+   "sujet": "jj gabriel entrainement regulier equipe premiere",
+   "ts": 1798745429.300418
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57066",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57066,
+   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid souhaite que JJ Gabriel s’entraîne RÉGULIÈREMENT avec l’équipe première afin qu’il puisse faire ses débuts au plus vite ! \n\nMarioCortegana & GuillermoRai_",
+   "ts": 1798745306.0,
+   "score": 8,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "jj gabriel entrainement regulier equipe premiere"
+  },
   {
    "cle": "RealMadrid_Fra:57060",
    "source": "RealMadrid_Fra",
