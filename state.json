@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57020
+  "RealMadrid_Fra": 57026
  },
  "sujets_recents": [
   {
@@ -139,12 +139,16 @@
   {
    "sujet": "endrick trent et huijsen absents entrainement",
    "ts": 1798714836.077009
+  },
+  {
+   "sujet": "Jude Bellingham declare son amour aux fans",
+   "ts": 1798719628.119083
   }
  ],
  "en_attente": [],
  "compteur": {
   "jour": "2026-12-31",
-  "nb": 6
+  "nb": 7
  },
- "dernier_creneau": "2026-12-31T08:56:00-04:00"
+ "dernier_creneau": "2026-12-31T09:49:00-04:00"
 }
