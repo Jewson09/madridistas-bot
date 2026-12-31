@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57059
+  "RealMadrid_Fra": 57063
  },
  "sujets_recents": [
   {
@@ -151,9 +151,28 @@
   {
    "sujet": "Endrick indisponible 3 a 5 mois",
    "ts": 1798738227.350952
+  },
+  {
+   "sujet": "Courtois et Endrick blesses longue duree",
+   "ts": 1798743047.501993
+  },
+  {
+   "sujet": "Positionnement tactique de JJ Gabriel",
+   "ts": 1798743047.501993
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57060",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57060,
+   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid souhaite voir JJ Gabriel évoluer soit en tant qu'ailier gauche, soit en tant que numéro 10. \n\nMarioCortegana & GuillermoRai_",
+   "ts": 1798742562.0,
+   "score": 8,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "Positionnement tactique de JJ Gabriel"
+  },
   {
    "cle": "RealMadrid_Fra:57054",
    "source": "RealMadrid_Fra",
