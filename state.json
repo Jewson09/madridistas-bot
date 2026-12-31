@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57048
+  "RealMadrid_Fra": 57054
  },
  "sujets_recents": [
   {
@@ -171,9 +171,24 @@
   {
    "sujet": "Real Madrid officialise l arrivee de JJ Gabriel",
    "ts": 1798737025.467364
+  },
+  {
+   "sujet": "JJ Gabriel exprime sa joie de signer",
+   "ts": 1798737629.254653
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57054",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57054,
+   "texte": "🚨 JJ Gabriel sur IG, s’exprimant ENTIÈREMENT EN ESPAGNOL :\n\n« Bonjour les Madridistas, aujourd’hui, je réalise un rêve. Signer au Real Madrid est un immense honneur.\n\nJe sais ce que représente cet écusson et l’histoire qui le sous-tend.\n\nMerci pour votre soutien, maintenant, c’est à mon tour de tout donner pour vous.\n\nHala Madrid Y Nada Más. »",
+   "ts": 1798737481.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "JJ Gabriel exprime sa joie de signer"
+  },
   {
    "cle": "RealMadrid_Fra:57045",
    "source": "RealMadrid_Fra",
