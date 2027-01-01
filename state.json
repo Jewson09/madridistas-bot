@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57090
+  "RealMadrid_Fra": 57092
  },
  "sujets_recents": [
   {
@@ -139,12 +139,16 @@
   {
    "sujet": "kroos designe ronaldo ramos modric coequipiers preferes",
    "ts": 1798803621.552307
+  },
+  {
+   "sujet": "fede valverde apprend de benzema et devient capitaine",
+   "ts": 1798811422.482162
   }
  ],
  "en_attente": [],
  "compteur": {
   "jour": "2027-01-01",
-  "nb": 8
+  "nb": 9
  },
- "dernier_creneau": "2027-01-01T10:24:00-04:00"
+ "dernier_creneau": "2027-01-01T11:54:00-04:00"
 }
