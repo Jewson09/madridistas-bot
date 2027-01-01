@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57108
+  "RealMadrid_Fra": 57110
  },
  "sujets_recents": [
   {
@@ -115,9 +115,24 @@
   {
    "sujet": "courtois vise un retour pour la supercoupe",
    "ts": 1798834824.832926
+  },
+  {
+   "sujet": "pas de negociations actives au real selon romano",
+   "ts": 1798836621.783009
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57109",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57109,
+   "texte": "🚨 NOUVEAU : Le Real Madrid n'est actuellement en négociations actives pour signer un nouveau joueur.\n\nAucune négociation n'est en cours pour conclure un quelconque accord.\n\nFabrizioRomano",
+   "ts": 1798836258.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "pas de negociations actives au real selon romano"
+  },
   {
    "cle": "RealMadrid_Fra:57107",
    "source": "RealMadrid_Fra",
