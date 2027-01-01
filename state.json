@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57104
+  "RealMadrid_Fra": 57106
  },
  "sujets_recents": [
   {
@@ -111,12 +111,16 @@
   {
    "sujet": "fede valverde apprend de benzema et devient capitaine",
    "ts": 1798811422.482162
+  },
+  {
+   "sujet": "jj gabriel vise le ballon d or au real",
+   "ts": 1798830620.736262
   }
  ],
  "en_attente": [],
  "compteur": {
   "jour": "2027-01-01",
-  "nb": 9
+  "nb": 10
  },
- "dernier_creneau": "2027-01-01T11:54:00-04:00"
+ "dernier_creneau": "2027-01-01T15:18:00-04:00"
 }
