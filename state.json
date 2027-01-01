@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57106
+  "RealMadrid_Fra": 57108
  },
  "sujets_recents": [
   {
@@ -111,9 +111,25 @@
   {
    "sujet": "jj gabriel vise le ballon d or au real",
    "ts": 1798830620.736262
+  },
+  {
+   "sujet": "courtois vise un retour pour la supercoupe",
+   "ts": 1798834824.832926
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57107",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57107,
+   "texte": "🚨 NOUVEAU : Le Real Madrid met tout en œuvre pour que Courtois soit à 100 % de ses capacités pour la Supercoupe. \n\ndiarioas",
+   "ts": 1798834747.0,
+   "score": 7,
+   "urgent": false,
+   "type": "blessure",
+   "sujet": "courtois vise un retour pour la supercoupe"
+  }
+ ],
  "compteur": {
   "jour": "2027-01-01",
   "nb": 10
