@@ -197,17 +197,6 @@
    "urgent": false,
    "type": "rumeur",
    "sujet": "Real Madrid interesse par Luka Vuskovic"
-  },
-  {
-   "cle": "RealMadrid_Fra:57042",
-   "source": "RealMadrid_Fra",
-   "msg_id": 57042,
-   "texte": "🚨 Les matchs que Thibaut Courtois devrait manquer :\n\n• Getafe\n• CE Europa\n• Levante\n• Málaga\n• LASK.",
-   "ts": 1798731474.0,
-   "score": 7,
-   "urgent": false,
-   "type": "blessure",
-   "sujet": "les matchs manques par thibaut courtois"
   }
  ],
  "compteur": {
