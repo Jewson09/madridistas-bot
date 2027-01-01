@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57085
+  "RealMadrid_Fra": 57087
  },
  "sujets_recents": [
   {
@@ -135,12 +135,16 @@
   {
    "sujet": "Fede Valverde emu par les enfants",
    "ts": 1798794620.622404
+  },
+  {
+   "sujet": "Erling Haaland pourrait rejoindre la Liga en 2027",
+   "ts": 1798799428.745614
   }
  ],
  "en_attente": [],
  "compteur": {
   "jour": "2027-01-01",
-  "nb": 6
+  "nb": 7
  },
- "dernier_creneau": "2027-01-01T09:01:00-04:00"
+ "dernier_creneau": "2027-01-01T09:44:00-04:00"
 }
