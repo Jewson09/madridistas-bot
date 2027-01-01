@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57110
+  "RealMadrid_Fra": 57112
  },
  "sujets_recents": [
   {
@@ -119,9 +119,24 @@
   {
    "sujet": "pas de negociations actives au real selon romano",
    "ts": 1798836621.783009
+  },
+  {
+   "sujet": "real madrid surveille dwayne malonga leganes",
+   "ts": 1798837839.098224
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57111",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57111,
+   "texte": "🚨 DERNIÈRE MINUTE : Le Real Madrid surveille Dwayne Malonga, ailier de 15 ans de Leganes\n\nRodra10_97",
+   "ts": 1798837694.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "real madrid surveille dwayne malonga leganes"
+  },
   {
    "cle": "RealMadrid_Fra:57109",
    "source": "RealMadrid_Fra",
