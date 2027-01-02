@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57150
+  "RealMadrid_Fra": 57154
  },
  "sujets_recents": [
   {
@@ -163,9 +163,24 @@
   {
    "sujet": "Guler et Courtois dans le XI 2026",
    "ts": 1798880429.543204
+  },
+  {
+   "sujet": "luka modric qualifie le real plus grand club",
+   "ts": 1798881043.874199
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57153",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57153,
+   "texte": "🗣️ Luka Modrić : « Le Real Madrid est le PLUS GRAND club de tous les temps.\n\nMilan est l'un des plus grands clubs de l'histoire. De véritables légendes du football ont joué pour Milan.",
+   "ts": 1798881028.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "luka modric qualifie le real plus grand club"
+  },
   {
    "cle": "RealMadrid_Fra:57134",
    "source": "RealMadrid_Fra",
