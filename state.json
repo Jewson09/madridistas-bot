@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57123
+  "RealMadrid_Fra": 57127
  },
  "sujets_recents": [
   {
@@ -135,19 +135,23 @@
   {
    "sujet": "real madrid envisage depart jorge cestero 2027",
    "ts": 1798875025.725044
+  },
+  {
+   "sujet": "Côme voulait recruter Daniel Yáñez",
+   "ts": 1798875624.366043
   }
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:57120",
+   "cle": "RealMadrid_Fra:57126",
    "source": "RealMadrid_Fra",
-   "msg_id": 57120,
-   "texte": "🚨 NOUVEAU : Mario Rivas et Joan Martínez sont intéressés par les clubs de La Liga.\n\nLes deux pourraient quitter le Real Madrid cet été. \n\nRodra10_97",
-   "ts": 1798874407.0,
-   "score": 7,
+   "msg_id": 57126,
+   "texte": "🚨 RÉVÉLÉ : Côme faisait partie des clubs qui ont le plus fort poussé pour Daniel Yáñez l'été dernier.\n\nLe joueur a choisi de rester au Real Madrid. \n\nRodra10_97",
+   "ts": 1798875493.0,
+   "score": 6,
    "urgent": false,
    "type": "rumeur",
-   "sujet": "Mario Rivas et Joan Martinez pourraient partir"
+   "sujet": "Côme voulait recruter Daniel Yáñez"
   },
   {
    "cle": "RealMadrid_Fra:57118",
@@ -163,7 +167,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 5
+  "nb": 6
  },
- "dernier_creneau": "2027-01-02T06:55:00-04:00"
+ "dernier_creneau": "2027-01-02T07:23:00-04:00"
 }
