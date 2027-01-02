@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57189
+  "RealMadrid_Fra": 57192
  },
  "sujets_recents": [
   {
@@ -211,9 +211,24 @@
   {
    "sujet": "trent alexander arnold blesse trois semaines",
    "ts": 1798886423.291273
+  },
+  {
+   "sujet": "trent alexander arnold milieu de terrain",
+   "ts": 1798890024.204109
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57190",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57190,
+   "texte": "🚨 NOUVEAU : Le Real Madrid a clairement indiqué que Trent pourrait jouer un RÔLE CLÉ au MILIEU DE TERRAIN maintenant que Thiago Pitarch est parti. \n\nMarioCortegana",
+   "ts": 1798889661.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "trent alexander arnold milieu de terrain"
+  },
   {
    "cle": "RealMadrid_Fra:57175",
    "source": "RealMadrid_Fra",
