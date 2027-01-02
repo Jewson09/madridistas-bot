@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57167
+  "RealMadrid_Fra": 57170
  },
  "sujets_recents": [
   {
@@ -191,9 +191,43 @@
   {
    "sujet": "mourinho s exprime sur jj gabriel",
    "ts": 1798883419.813822
+  },
+  {
+   "sujet": "mourinho dement le depart de vinicius en janvier",
+   "ts": 1798884026.693152
+  },
+  {
+   "sujet": "mourinho s exprime sur la suspension de mbappe",
+   "ts": 1798884026.693152
+  },
+  {
+   "sujet": "mourinho clarifie ses propos sur l arbitrage",
+   "ts": 1798884026.693152
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57169",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57169,
+   "texte": "🚨 Mourinho : « Mbappé est à un carton jaune d'une suspension ? Quatre cartons jaunes en 18 matchs pour un joueur passionné qui veut gagner… cela ne me semble pas excessif.\n\nAu cinquième carton jaune, il sera suspendu pour un match. Nous perdrons un joueur clé.\n\nEndrick étant indisponible… voilà la situation. Sans lui, nous avons Carlos.",
+   "ts": 1798883649.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho s exprime sur la suspension de mbappe"
+  },
+  {
+   "cle": "RealMadrid_Fra:57168",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57168,
+   "texte": "🚨🚨 Mourinho : « Concernant l’évocation d’une « main cachée » [« mano negra »], je tiens à préciser qu’en réécoutant mes propos, je n’étais pas satisfait de mon choix de mots. Je n’aimais pas la façon dont je l’avais formulé. »\n\nJe vais remplacer cette expression par une affirmation plus objective : les matchs que nous avons perdus sont dus à des erreurs de l’arbitre ou de la VAR.\n\nSi je pouvais revenir sur ce que j'ai dit précédemment, je le ferais et le remplacerais par ceci : l'arbitre et la VAR ont eu un impact majeur contre l'Atlético, et la VAR a également eu un impact significatif contre le Betis et Alavés, même si, pour être honnête, j'ai aussi contribué à ces résultats. Quant au match nul à Bilbao… eh bien, rien à dire.",
+   "ts": 1798883474.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho clarifie ses propos sur l arbitrage"
+  },
   {
    "cle": "RealMadrid_Fra:57166",
    "source": "RealMadrid_Fra",
@@ -340,7 +374,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 9
+  "nb": 10
  },
- "dernier_creneau": "2027-01-02T08:58:00-04:00"
+ "dernier_creneau": "2027-01-02T09:28:00-04:00"
 }
