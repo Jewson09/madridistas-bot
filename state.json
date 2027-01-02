@@ -1,13 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57208
+  "RealMadrid_Fra": 57210
  },
  "sujets_recents": [
-  {
-   "sujet": "les matchs manques par thibaut courtois",
-   "ts": 1798731638.874371
-  },
   {
    "sujet": "Real Madrid interesse par Luka Vuskovic",
    "ts": 1798735825.061461
@@ -227,6 +223,10 @@
   {
    "sujet": "AC Milan envisage retour pour Endrick",
    "ts": 1798903853.175365
+  },
+  {
+   "sujet": "Mourinho observe le prochain adversaire en coupe",
+   "ts": 1798905019.326988
   }
  ],
  "en_attente": [
@@ -427,6 +427,17 @@
    "urgent": false,
    "type": "stat",
    "sujet": "Comparaison points Real Madrid quatre dernières saisons"
+  },
+  {
+   "cle": "RealMadrid_Fra:57209",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57209,
+   "texte": "🚨 Le Real Madrid Castilla affronte actuellement le CE Europa, l'adversaire de la Copa del Rey du Real Madrid.\n\nJosé Mourinho regarde aux côtés de João Tralhão, Khedira, Pedro Machado.\n\nalvaro_esteban6",
+   "ts": 1798904867.0,
+   "score": 6,
+   "urgent": false,
+   "type": "autre",
+   "sujet": "Mourinho observe le prochain adversaire en coupe"
   },
   {
    "cle": "RealMadrid_Fra:57202",
