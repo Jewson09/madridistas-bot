@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57131
+  "RealMadrid_Fra": 57133
  },
  "sujets_recents": [
   {
@@ -139,9 +139,24 @@
   {
    "sujet": "Côme voulait recruter Daniel Yáñez",
    "ts": 1798875624.366043
+  },
+  {
+   "sujet": "Comparaison points Real Madrid quatre dernières saisons",
+   "ts": 1798876842.50388
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57132",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57132,
+   "texte": "🚨 STATISTIQUES : Points du Real Madrid à ce stade lors des 4 dernières saisons :\n\n• 23/24 : 45 points\n• 24/25 : 40 points\n• 25/26 : 42 points\n• 26/27 : 43 points",
+   "ts": 1798876448.0,
+   "score": 7,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "Comparaison points Real Madrid quatre dernières saisons"
+  },
   {
    "cle": "RealMadrid_Fra:57126",
    "source": "RealMadrid_Fra",
