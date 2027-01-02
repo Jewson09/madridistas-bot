@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57201
+  "RealMadrid_Fra": 57202
  },
  "sujets_recents": [
   {
@@ -223,6 +223,10 @@
   {
    "sujet": "Jorge Cestero convoqué pour affronter Getafe",
    "ts": 1798899018.720238
+  },
+  {
+   "sujet": "Calendrier des matchs du Real Madrid janvier",
+   "ts": 1798900844.480942
   }
  ],
  "en_attente": [
@@ -401,6 +405,17 @@
    "urgent": false,
    "type": "stat",
    "sujet": "Comparaison points Real Madrid quatre dernières saisons"
+  },
+  {
+   "cle": "RealMadrid_Fra:57202",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57202,
+   "texte": "🗓⚽️ Madridistas, voici notre calendrier du mois de Janvier !",
+   "ts": 1798900385.0,
+   "score": 6,
+   "urgent": false,
+   "type": "autre",
+   "sujet": "Calendrier des matchs du Real Madrid janvier"
   },
   {
    "cle": "RealMadrid_Fra:57193",
