@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57121
+  "RealMadrid_Fra": 57123
  },
  "sujets_recents": [
   {
@@ -131,6 +131,10 @@
   {
    "sujet": "Rodrygo pourrait jouer sous Mourinho",
    "ts": 1798874421.424108
+  },
+  {
+   "sujet": "real madrid envisage depart jorge cestero 2027",
+   "ts": 1798875025.725044
   }
  ],
  "en_attente": [
@@ -159,7 +163,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 4
+  "nb": 5
  },
- "dernier_creneau": "2027-01-02T06:20:00-04:00"
+ "dernier_creneau": "2027-01-02T06:55:00-04:00"
 }
