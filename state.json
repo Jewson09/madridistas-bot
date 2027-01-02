@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57136
+  "RealMadrid_Fra": 57139
  },
  "sujets_recents": [
   {
@@ -151,9 +151,28 @@
   {
    "sujet": "rodrygo dans les dernieres etapes de convalescence",
    "ts": 1798877422.580891
+  },
+  {
+   "sujet": "vinicius junior statistique exceptionnelle ligue des champions",
+   "ts": 1798878023.938345
+  },
+  {
+   "sujet": "kylian mbappe meilleur buteur ligue des champions",
+   "ts": 1798878023.938345
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57137",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57137,
+   "texte": "🚨 Kylian Mbappé a été le meilleur buteur de la Ligue des champions en 2025 et 2026. 🔥",
+   "ts": 1798877562.0,
+   "score": 7,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "kylian mbappe meilleur buteur ligue des champions"
+  },
   {
    "cle": "RealMadrid_Fra:57134",
    "source": "RealMadrid_Fra",
@@ -212,7 +231,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 6
+  "nb": 7
  },
- "dernier_creneau": "2027-01-02T07:23:00-04:00"
+ "dernier_creneau": "2027-01-02T07:52:00-04:00"
 }
