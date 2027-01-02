@@ -1,13 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57197
+  "RealMadrid_Fra": 57200
  },
  "sujets_recents": [
-  {
-   "sujet": "declaration vinicius junior sur l annee 2027",
-   "ts": 1798723829.625497
-  },
   {
    "sujet": "jude bellingham souhaite des titres pour 2027",
    "ts": 1798725025.302058
@@ -223,9 +219,24 @@
   {
    "sujet": "record de buts en ligue des champions",
    "ts": 1798896023.395042
+  },
+  {
+   "sujet": "liste des joueurs convoqués pour le match",
+   "ts": 1798897223.150572
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57200",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57200,
+   "texte": "📋✅ Voici les joueurs convoqués pour le match !",
+   "ts": 1798896981.0,
+   "score": 8,
+   "urgent": false,
+   "type": "match",
+   "sujet": "liste des joueurs convoqués pour le match"
+  },
   {
    "cle": "RealMadrid_Fra:57196",
    "source": "RealMadrid_Fra",
