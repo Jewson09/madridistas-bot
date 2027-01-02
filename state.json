@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57170
+  "RealMadrid_Fra": 57176
  },
  "sujets_recents": [
   {
@@ -203,9 +203,69 @@
   {
    "sujet": "mourinho clarifie ses propos sur l arbitrage",
    "ts": 1798884026.693152
+  },
+  {
+   "sujet": "jorge cestero promeu en equipe premiere",
+   "ts": 1798885222.998615
+  },
+  {
+   "sujet": "mourinho evoque les defenseurs centraux disponibles",
+   "ts": 1798885222.998615
+  },
+  {
+   "sujet": "mourinho donne des nouvelles de militao et rudiger",
+   "ts": 1798885222.998615
+  },
+  {
+   "sujet": "mourinho s exprime sur le positionnement de rodrygo",
+   "ts": 1798885222.998615
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57175",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57175,
+   "texte": "🚨💣 INFO DE DERNIÈRE MINUTE : Jorge Cestero a été PROMU DÉFINITIVEMENT dans l'ÉQUIPE PREMIÈRE du Real Madrid.\n\nIl remplacera Thiago Pitarch. \n\nRodra10_97",
+   "ts": 1798885064.0,
+   "score": 7,
+   "urgent": false,
+   "type": "transfert",
+   "sujet": "jorge cestero promeu en equipe premiere"
+  },
+  {
+   "cle": "RealMadrid_Fra:57173",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57173,
+   "texte": "🚨🗣️ José Mourinho : « Tant que Dean Huijsen est absent, Antonio Rüdiger et Eder Militão, ainsi qu'Ibrahima Konaté, sont les défenseurs centraux disponibles pour nous.\n\nNous avons des compétitions en Liga et en Ligue des Champions. Pour moi, le travail en Ligue des Champions n'est pas terminé.\n\nIl reste encore beaucoup de matchs pour Konaté, Militão et Antonio. Militão va beaucoup jouer, et il est prêt à jouer. »",
+   "ts": 1798884667.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho evoque les defenseurs centraux disponibles"
+  },
+  {
+   "cle": "RealMadrid_Fra:57172",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57172,
+   "texte": "🚨🗣️ José Mourinho : « L'état de santé d'Eder Militão s'améliore de plus en plus.\n\nIl est prêt à jouer, je peux le dire. Antonio Rüdiger ne peut pas jouer contre l'Europa, il ne peut pas jouer sur pelouse artificielle, il jouera donc demain. »",
+   "ts": 1798884190.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho donne des nouvelles de militao et rudiger"
+  },
+  {
+   "cle": "RealMadrid_Fra:57171",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57171,
+   "texte": "🚨🗣️ José Mourinho : « Rodrygo n’est pas un numéro 9, mais il peut jouer en pointe et sur les ailes. D’un côté, c’est un avantage, car cela renforce la transition, mais de l’autre, on y perd beaucoup. »",
+   "ts": 1798884052.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho s exprime sur le positionnement de rodrygo"
+  },
   {
    "cle": "RealMadrid_Fra:57169",
    "source": "RealMadrid_Fra",
