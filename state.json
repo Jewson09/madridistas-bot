@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57162
+  "RealMadrid_Fra": 57167
  },
  "sujets_recents": [
   {
@@ -179,9 +179,43 @@
   {
    "sujet": "rodrygo pas pret pour les prochains matchs",
    "ts": 1798882846.241541
+  },
+  {
+   "sujet": "mourinho accorde sa confiance a lunin",
+   "ts": 1798883419.813822
+  },
+  {
+   "sujet": "mourinho confirme la forme de vinicius",
+   "ts": 1798883419.813822
+  },
+  {
+   "sujet": "mourinho s exprime sur jj gabriel",
+   "ts": 1798883419.813822
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57166",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57166,
+   "texte": "🚨 Mourinho à propos de la blessure de Courtois : « Courtois est Courtois, le meilleur au monde. Mais si on me demandait de choisir un gardien, je prendrais Lunin. Je n’envisagerais même pas un autre. Il connaît ses coéquipiers et le club. Il est très calme et nous rassure complètement. »",
+   "ts": 1798883226.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho accorde sa confiance a lunin"
+  },
+  {
+   "cle": "RealMadrid_Fra:57165",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57165,
+   "texte": "🚨 Mourinho : « Vinicius ? Je l’ai vu en pleine forme. Il est revenu exactement comme avant. Il est arrivé comme d’habitude, riant et plaisantant. Après ces quatre séances d’entraînement, il m’a prouvé qu’il était prêt à jouer. Idem pour Brahim, Diomande, Arda… Tout le monde se porte bien. Cette courte pause leur a fait un bien fou, vraiment beaucoup de bien. »",
+   "ts": 1798883045.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho confirme la forme de vinicius"
+  },
   {
    "cle": "RealMadrid_Fra:57160",
    "source": "RealMadrid_Fra",
@@ -236,6 +270,17 @@
    "urgent": false,
    "type": "stat",
    "sujet": "Comparaison points Real Madrid quatre dernières saisons"
+  },
+  {
+   "cle": "RealMadrid_Fra:57163",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57163,
+   "texte": "🚨 Mourinho : « JJ Gabriel ? Je ne le connais pas vraiment. C’est un grand talent, c’est certain. Si le Real Madrid le veut, et vu le niveau de concurrence auquel ils sont confrontés, c’est forcément parce qu’il a un énorme potentiel. »\n\nJe dis toujours que pour les joueurs, l'âge n'a pas d'importance. Ce qui compte, c'est leur potentiel et leur comportement sur le terrain. Un joueur offensif, un ailier, surtout à gauche, s'il est meilleur que Diomande ou Vinicius, il jouera sans problème.\n\nS'il n'en est pas encore là, il a besoin de progresser, et nous serons là pour l'aider. Nous serons toujours là pour soutenir son développement.\n\nS’il montre du potentiel, nous l’aiderons à progresser, comme je l’ai fait avec d’autres jeunes joueurs, et comme le Real Madrid l’a fait avec des joueurs comme Vinicius, Arda et Rodrygo. Cela fait partie intégrante de la culture du Real Madrid : former les jeunes talents jusqu’au niveau requis pour l’équipe première.",
+   "ts": 1798882881.0,
+   "score": 6,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "mourinho s exprime sur jj gabriel"
   },
   {
    "cle": "RealMadrid_Fra:57150",
