@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57145
+  "RealMadrid_Fra": 57148
  },
  "sujets_recents": [
   {
@@ -163,17 +163,6 @@
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:57137",
-   "source": "RealMadrid_Fra",
-   "msg_id": 57137,
-   "texte": "🚨 Kylian Mbappé a été le meilleur buteur de la Ligue des champions en 2025 et 2026. 🔥",
-   "ts": 1798877562.0,
-   "score": 7,
-   "urgent": false,
-   "type": "stat",
-   "sujet": "kylian mbappe meilleur buteur ligue des champions"
-  },
-  {
    "cle": "RealMadrid_Fra:57134",
    "source": "RealMadrid_Fra",
    "msg_id": 57134,
@@ -231,7 +220,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 7
+  "nb": 8
  },
- "dernier_creneau": "2027-01-02T07:52:00-04:00"
+ "dernier_creneau": "2027-01-02T08:24:00-04:00"
 }
