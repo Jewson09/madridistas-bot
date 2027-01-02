@@ -121,22 +121,10 @@
    "ts": 1798837839.098224
   }
  ],
- "en_attente": [
-  {
-   "cle": "RealMadrid_Fra:57107",
-   "source": "RealMadrid_Fra",
-   "msg_id": 57107,
-   "texte": "🚨 NOUVEAU : Le Real Madrid met tout en œuvre pour que Courtois soit à 100 % de ses capacités pour la Supercoupe. \n\ndiarioas",
-   "ts": 1798834747.0,
-   "score": 7,
-   "urgent": false,
-   "type": "blessure",
-   "sujet": "courtois vise un retour pour la supercoupe"
-  }
- ],
+ "en_attente": [],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 2
+  "nb": 3
  },
- "dernier_creneau": "2027-01-02T03:35:00-04:00"
+ "dernier_creneau": "2027-01-02T05:04:00-04:00"
 }
