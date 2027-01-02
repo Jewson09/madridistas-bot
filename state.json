@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57195
+  "RealMadrid_Fra": 57197
  },
  "sujets_recents": [
   {
@@ -215,9 +215,28 @@
   {
    "sujet": "efforts de trent alexander arnold salues en interne",
    "ts": 1798893029.347112
+  },
+  {
+   "sujet": "retour de carvajal au bernabeu apres blessure",
+   "ts": 1798896023.395042
+  },
+  {
+   "sujet": "record de buts en ligue des champions",
+   "ts": 1798896023.395042
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57196",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57196,
+   "texte": "🚨 Le plus grand nombre de buts marqués en Ligue des champions au cours d'une seule année civile. ⭐️",
+   "ts": 1798896011.0,
+   "score": 7,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "record de buts en ligue des champions"
+  },
   {
    "cle": "RealMadrid_Fra:57190",
    "source": "RealMadrid_Fra",
@@ -452,7 +471,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 11
+  "nb": 12
  },
  "dernier_creneau": "2027-01-02T09:28:00-04:00"
 }
