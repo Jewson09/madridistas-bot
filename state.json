@@ -1,17 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57202
+  "RealMadrid_Fra": 57206
  },
  "sujets_recents": [
-  {
-   "sujet": "dean huijsen quasiment forfait contre getafe",
-   "ts": 1798728631.793371
-  },
-  {
-   "sujet": "real madrid officialise l arrivee de jj gabriel",
-   "ts": 1798729231.902924
-  },
   {
    "sujet": "les matchs manques par thibaut courtois",
    "ts": 1798731638.874371
@@ -227,6 +219,10 @@
   {
    "sujet": "Calendrier des matchs du Real Madrid janvier",
    "ts": 1798900844.480942
+  },
+  {
+   "sujet": "situation vinicius junior horizon ete 2027",
+   "ts": 1798902032.518535
   }
  ],
  "en_attente": [
@@ -240,6 +236,17 @@
    "urgent": false,
    "type": "match",
    "sujet": "liste des joueurs convoqués pour le match"
+  },
+  {
+   "cle": "RealMadrid_Fra:57205",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57205,
+   "texte": "🚨 RÉVÉLÉ : Ni le Real Madrid ni Vini Jr. n'ont envisagé un départ en janvier jusqu'à présent, bien que les deux parties aient reconnu que la situation est COMPLEXE.\n\nAucun club n'est à l'aise avec le fait qu'un joueur qui vient de renouveler son contrat avec un salaire d'environ € 25M net par saison ne soit pas un titulaire indiscutable, et aucun joueur du calibre de Vini Jr. n'est satisfait de ce statut.\n\nIl conviendra de suivre de près ce sujet durant l'été 2027, car la situation sera DIFFÉRENTE si elle ne change pas.\n\nPar ailleurs, des proches de José Mourinho ont affirmé que l'entraîneur croit sincèrement que Vini jouera un rôle important dans la seconde moitié de la saison. \n\nMarioCortegana",
+   "ts": 1798902026.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "situation vinicius junior horizon ete 2027"
   },
   {
    "cle": "RealMadrid_Fra:57196",
