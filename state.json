@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57206
+  "RealMadrid_Fra": 57208
  },
  "sujets_recents": [
   {
@@ -223,6 +223,10 @@
   {
    "sujet": "situation vinicius junior horizon ete 2027",
    "ts": 1798902032.518535
+  },
+  {
+   "sujet": "AC Milan envisage retour pour Endrick",
+   "ts": 1798903853.175365
   }
  ],
  "en_attente": [
@@ -236,6 +240,17 @@
    "urgent": false,
    "type": "match",
    "sujet": "liste des joueurs convoqués pour le match"
+  },
+  {
+   "cle": "RealMadrid_Fra:57207",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57207,
+   "texte": "🚨🗣️ FabrizioRomano : « Je pense que l’AC Milan reviendra à la charge pour Endrick cet été.\n\nCet été, la position du Real Madrid pourrait être DIFFÉRENTE.\n\nL'histoire d'amour entre Endrick et l'AC Milan n'est PAS terminée.",
+   "ts": 1798903814.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "AC Milan envisage retour pour Endrick"
   },
   {
    "cle": "RealMadrid_Fra:57205",
