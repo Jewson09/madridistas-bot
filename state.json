@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57156
+  "RealMadrid_Fra": 57159
  },
  "sujets_recents": [
   {
@@ -167,9 +167,24 @@
   {
    "sujet": "luka modric qualifie le real plus grand club",
    "ts": 1798881043.874199
+  },
+  {
+   "sujet": "Mourinho satisfait de son effectif actuel",
+   "ts": 1798882227.126176
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57158",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57158,
+   "texte": "🚨 Mourinho : « Le départ de Thiago Pitarch ? Mercato hivernal ? Je suis satisfait de mon effectif. Je ne demanderai rien au club. »\n\nSuite au départ de Thiago, nous pensions que Trent nous serait utile au milieu de terrain. Sa blessure n'est pas grave.\n\nTrent n'est pas un milieu de terrain, mais il peut y jouer. Valverde est également une option au milieu. Arda aussi. Cestero sera sur le banc demain.",
+   "ts": 1798881915.0,
+   "score": 7,
+   "urgent": false,
+   "type": "declaration",
+   "sujet": "Mourinho satisfait de son effectif actuel"
+  },
   {
    "cle": "RealMadrid_Fra:57153",
    "source": "RealMadrid_Fra",
