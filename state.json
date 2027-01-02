@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57133
+  "RealMadrid_Fra": 57136
  },
  "sujets_recents": [
   {
@@ -143,9 +143,28 @@
   {
    "sujet": "Comparaison points Real Madrid quatre dernières saisons",
    "ts": 1798876842.50388
+  },
+  {
+   "sujet": "options offensives avec le retour de rodrygo",
+   "ts": 1798877422.580891
+  },
+  {
+   "sujet": "rodrygo dans les dernieres etapes de convalescence",
+   "ts": 1798877422.580891
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57134",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57134,
+   "texte": "🚨 MISE À JOUR : Rodrygo est dans les DERNIÈRES ÉTAPES de sa convalescence.\n\nIl a encore besoin d'une autorisation pour jouer. \n\nmarca",
+   "ts": 1798876852.0,
+   "score": 7,
+   "urgent": false,
+   "type": "blessure",
+   "sujet": "rodrygo dans les dernieres etapes de convalescence"
+  },
   {
    "cle": "RealMadrid_Fra:57132",
    "source": "RealMadrid_Fra",
@@ -156,6 +175,17 @@
    "urgent": false,
    "type": "stat",
    "sujet": "Comparaison points Real Madrid quatre dernières saisons"
+  },
+  {
+   "cle": "RealMadrid_Fra:57136",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57136,
+   "texte": "🚨 Lorsque Rodrygo reviendra, il élargira les options offensives de José Mourinho.\n\nIl n'a pas forcément besoin de déloger l'un des titulaires. \n\nmarca",
+   "ts": 1798877118.0,
+   "score": 6,
+   "urgent": false,
+   "type": "avis",
+   "sujet": "options offensives avec le retour de rodrygo"
   },
   {
    "cle": "RealMadrid_Fra:57126",
