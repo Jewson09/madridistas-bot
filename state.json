@@ -123,17 +123,6 @@
  ],
  "en_attente": [
   {
-   "cle": "RealMadrid_Fra:57109",
-   "source": "RealMadrid_Fra",
-   "msg_id": 57109,
-   "texte": "🚨 NOUVEAU : Le Real Madrid n'est actuellement en négociations actives pour signer un nouveau joueur.\n\nAucune négociation n'est en cours pour conclure un quelconque accord.\n\nFabrizioRomano",
-   "ts": 1798836258.0,
-   "score": 7,
-   "urgent": false,
-   "type": "rumeur",
-   "sujet": "pas de negociations actives au real selon romano"
-  },
-  {
    "cle": "RealMadrid_Fra:57107",
    "source": "RealMadrid_Fra",
    "msg_id": 57107,
@@ -147,7 +136,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 1
+  "nb": 2
  },
- "dernier_creneau": "2027-01-02T03:01:00-04:00"
+ "dernier_creneau": "2027-01-02T03:35:00-04:00"
 }
