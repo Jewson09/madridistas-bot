@@ -1,13 +1,9 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57148
+  "RealMadrid_Fra": 57150
  },
  "sujets_recents": [
-  {
-   "sujet": "Le staff croit en la remontada Liga",
-   "ts": 1798707023.12081
-  },
   {
    "sujet": "Thibaut Courtois blesse a l entrainement",
    "ts": 1798712426.352254
@@ -159,6 +155,14 @@
   {
    "sujet": "kylian mbappe meilleur buteur ligue des champions",
    "ts": 1798878023.938345
+  },
+  {
+   "sujet": "Mbappe et Courtois dans le XI 2026",
+   "ts": 1798880429.543204
+  },
+  {
+   "sujet": "Guler et Courtois dans le XI 2026",
+   "ts": 1798880429.543204
   }
  ],
  "en_attente": [
@@ -183,6 +187,28 @@
    "urgent": false,
    "type": "stat",
    "sujet": "Comparaison points Real Madrid quatre dernières saisons"
+  },
+  {
+   "cle": "RealMadrid_Fra:57150",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57150,
+   "texte": "🚨 Kylian Mbappé et Thibaut Courtois sont inclus dans le XI avec le plus de G/A pour 2026. \n\nScore90_",
+   "ts": 1798880409.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "Mbappe et Courtois dans le XI 2026"
+  },
+  {
+   "cle": "RealMadrid_Fra:57149",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57149,
+   "texte": "🚨 Arda Güler et Thibaut Courtois sont inclus dans le XI avec le plus de passes décisives pour 2026. 💫\n\nScore90_",
+   "ts": 1798880116.0,
+   "score": 6,
+   "urgent": false,
+   "type": "stat",
+   "sujet": "Guler et Courtois dans le XI 2026"
   },
   {
    "cle": "RealMadrid_Fra:57136",
