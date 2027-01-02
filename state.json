@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57159
+  "RealMadrid_Fra": 57162
  },
  "sujets_recents": [
   {
@@ -171,9 +171,28 @@
   {
    "sujet": "Mourinho satisfait de son effectif actuel",
    "ts": 1798882227.126176
+  },
+  {
+   "sujet": "mourinho affirme qu endrick restait en janvier",
+   "ts": 1798882846.241541
+  },
+  {
+   "sujet": "rodrygo pas pret pour les prochains matchs",
+   "ts": 1798882846.241541
   }
  ],
  "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57160",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57160,
+   "texte": "🚨 Mourinho : « Rodrygo n’est PAS encore prêt à jouer, ni demain, ni contre Levante la semaine prochaine. Il s’entraîne avec nous, mais il n’est pas prêt à jouer. »\n\nLa période de convalescence est assez longue. D'un côté, c'est un avantage, car cela garantit une bonne récupération, mais de l'autre, on finit par rater beaucoup de choses.",
+   "ts": 1798882360.0,
+   "score": 7,
+   "urgent": false,
+   "type": "blessure",
+   "sujet": "rodrygo pas pret pour les prochains matchs"
+  },
   {
    "cle": "RealMadrid_Fra:57158",
    "source": "RealMadrid_Fra",
@@ -276,7 +295,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 8
+  "nb": 9
  },
- "dernier_creneau": "2027-01-02T08:24:00-04:00"
+ "dernier_creneau": "2027-01-02T08:58:00-04:00"
 }
