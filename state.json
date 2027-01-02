@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57176
+  "RealMadrid_Fra": 57177
  },
  "sujets_recents": [
   {
@@ -215,6 +215,10 @@
   {
    "sujet": "mourinho s exprime sur le positionnement de rodrygo",
    "ts": 1798885222.998615
+  },
+  {
+   "sujet": "trent alexander arnold blesse trois semaines",
+   "ts": 1798886423.291273
   }
  ],
  "en_attente": [
@@ -430,7 +434,7 @@
  ],
  "compteur": {
   "jour": "2027-01-02",
-  "nb": 10
+  "nb": 11
  },
  "dernier_creneau": "2027-01-02T09:28:00-04:00"
 }
