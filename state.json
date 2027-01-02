@@ -1,7 +1,7 @@
 {
  "derniers_ids": {
   "realmadridcdf": 89274,
-  "RealMadrid_Fra": 57117
+  "RealMadrid_Fra": 57121
  },
  "sujets_recents": [
   {
@@ -123,9 +123,40 @@
   {
    "sujet": "pas de venue de mastantuono pour remplacer endrick",
    "ts": 1798873822.531214
+  },
+  {
+   "sujet": "Mario Rivas et Joan Martinez pourraient partir",
+   "ts": 1798874421.424108
+  },
+  {
+   "sujet": "Rodrygo pourrait jouer sous Mourinho",
+   "ts": 1798874421.424108
   }
  ],
- "en_attente": [],
+ "en_attente": [
+  {
+   "cle": "RealMadrid_Fra:57120",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57120,
+   "texte": "🚨 NOUVEAU : Mario Rivas et Joan Martínez sont intéressés par les clubs de La Liga.\n\nLes deux pourraient quitter le Real Madrid cet été. \n\nRodra10_97",
+   "ts": 1798874407.0,
+   "score": 7,
+   "urgent": false,
+   "type": "rumeur",
+   "sujet": "Mario Rivas et Joan Martinez pourraient partir"
+  },
+  {
+   "cle": "RealMadrid_Fra:57118",
+   "source": "RealMadrid_Fra",
+   "msg_id": 57118,
+   "texte": "🚨 NOUVEAU : Rodrygo pourrait jouer un rôle IMPORTANT sous les ordres de José Mourinho suite à la blessure d’Endrick, grâce à sa polyvalence offensive. \n\nmarca",
+   "ts": 1798874149.0,
+   "score": 6,
+   "urgent": false,
+   "type": "avis",
+   "sujet": "Rodrygo pourrait jouer sous Mourinho"
+  }
+ ],
  "compteur": {
   "jour": "2027-01-02",
   "nb": 4
